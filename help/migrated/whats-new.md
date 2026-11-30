@@ -6,9 +6,9 @@ exl-id: da46f186-3ff3-422a-af49-31c7405fd584
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: b05fc0d33acf0b594a64f3ad4aa9a5c8e570ab30
+source-git-commit: ef9a0b2025b894d8bf1211ab868d6a8e21426570
 workflow-type: tm+mt
-source-wordcount: '4748'
+source-wordcount: '4825'
 ht-degree: 1%
 ---
 
@@ -88,6 +88,12 @@ Adobe Learning Manager现在与Adobe Experience Manager Assets集成，允许作
 ### 讲师审批或自动完成
 
 作者现在可以选择是要求讲师批准或自动完成文件提交。 此设置与“评估计划”无关。
+
+## 对NRPS的LTI支持
+
+Adobe Learning Manager现在通过“学习工具互操作性”的可选“名称和角色配置服务”端点来读取自定义学习者属性。 它还会从启动请求中读取这些信息。 国家/地区或城市等属性存储在可分组的配置文件字段中。 启动参数需要一个前缀，以便Adobe Learning Manager识别它们。 某些学习系统（例如Moodle）不支持此端点。 在集成文档中了解更多信息。
+
+[了解详情](/help/migrated/integration-admin/feature-summary/lti-support-for-nrps.md)
 
 ## 学习者助理的模型上下文协议服务器
 

@@ -7,9 +7,9 @@ exl-id: ae9251b6-5326-42c2-881e-2ab3393d9e17
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: ba51f210cd63e074c009aa167173cfee35a44fe1
+source-git-commit: ef9a0b2025b894d8bf1211ab868d6a8e21426570
 workflow-type: tm+mt
-source-wordcount: '40347'
+source-wordcount: '40424'
 ht-degree: 55%
 ---
 # Adobe Learning Manager发行说明
@@ -64,6 +64,10 @@ Live Hub现在支持多达5,000名与会者的会议、多语言隐藏字幕以�
 **适用于学习者助理的模型上下文协议服务器：**&#x200B;学习者可以通过模型上下文协议(MCP)服务器，从其已使用的工具（例如ChatGPT、Claude和自定义代理）访问Learning Manager。 管理员在“集成管理员”应用程序中配置服务器。 它提供搜索、列出注册、获取学习对象、获取用户个人资料、回答学习内容问题以及获取个性化学习路径功能。
 
 [了解详情](/help/migrated/integration-admin/feature-summary/configure-alm-mcp-server.md)
+
+**对NRPS的LTI支持：** Adobe Learning Manager现在通过“学习工具互操作性”的可选“名称和角色配置服务”端点读取自定义学习者属性。 它还会从启动请求中读取这些信息。 国家/地区或城市等属性存储在可分组的配置文件字段中。 启动参数需要一个前缀，以便Adobe Learning Manager识别它们。 某些学习系统（例如Moodle）不支持此端点。 在集成文档中了解更多信息。
+
+[了解详情](/help/migrated/integration-admin/feature-summary/lti-support-for-nrps.md)
 
 **课程和实例电子邮件生成器：**&#x200B;现在，课程级和实例级电子邮件提供了完整的电子邮件生成器体验。 管理员定义帐户布局和模板，作者可在继承布局和格式设置时自定义课程和实例电子邮件。 模板可链接到最近的可用布局，您可以通过取消链接模板来单独对其进行编辑。 **横幅**&#x200B;和&#x200B;**签名**&#x200B;设置已从&#x200B;**设置**&#x200B;选项卡（已删除）移至&#x200B;**全局布局**。 如果您的帐户已启用Email Builder，则您会自动收到这些更改。
 

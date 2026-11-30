@@ -3,9 +3,9 @@ description: 了解如何使用讨论区订阅设置和订阅者API配置摘要�
 jcr-language: en_us
 title: 2026年11月API更改
 exl-id: 9b2d3856-810c-4352-bf18-667f698d4d70
-source-git-commit: 4234f3cc3b9d77a7f9d197d2df2160ec62edd6d6
+source-git-commit: 84a1a66a1307fafff76526169bd2c8c534bdd538
 workflow-type: tm+mt
-source-wordcount: '5724'
+source-wordcount: '9744'
 ht-degree: 4%
 ---
 
@@ -743,25 +743,25 @@ https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10
 
 **响应正文**
 
-&lbrace;
+{
 
-&quot;links&quot;： &lbrace;
+&quot;links&quot;： {
 
 &quot;self&quot;： &quot;[https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10&amp;filter.loTypes=course&amp;sort=dateEnrolled&amp;includeHierarchicalEnrollments=false&amp;includeMultiInstanceEnrollments=true](https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page%5blimit%5d=10&filter.loTypes=course&sort=dateEnrolled&includeHierarchicalEnrollments=false&includeMultiInstanceEnrollments=true)&quot;，
 
 &quot;next&quot;： &quot;[https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10&amp;filter.loTypes=course&amp;sort=dateEnrolled&amp;includeHierarchicalEnrollments=false&amp;includeMultiInstanceEnrollments=true&amp;page\[cursor\]=eyJb3Vyc2VNdWx0aSI6MCwiam9iQWlkIjowLCJb3Vyc2UiOjEwLCJsLCJzwfybmluZ1Byb2dyYW0iOjAsImNlcnRpZmljYXRpb24iOjB9](https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page%5blimit%5d=10&filter.loTypes=course&sort=dateEnrolled&includeHierarchicalEnrollments=false&includeMultiInstanceEnrollments=true&page%5bcursor%5d=eyJjb3Vyc2VNdWx0aSI6MCwiam9iQWlkIjowLCJjb3Vyc2UiOjEwLCJsZWFybmluZ1Byb2dyYW0iOjAsImNlcnRpZmljYXRpb24iOjB9)&quot;
 
-&rbrace;,
+},
 
-&quot;data&quot;： \&lbrack;
+&quot;data&quot;： \[
 
-&lbrace;
+{
 
 &quot;id&quot;： &quot;course：15067_30122_3400468&quot;，
 
 &quot;type&quot;： &quot;learningObjectInstanceEnrollment&quot;，
 
-&quot;attributes&quot;： &lbrace;
+&quot;attributes&quot;： {
 
 &quot;completionDeadline&quot;： &quot;2026-02-24T10:50:45.000Z&quot;，
 
@@ -775,73 +775,73 @@ https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10
 
 &quot;state&quot;： &quot;PENDING_APPROVAL&quot;
 
-&rbrace;,
+},
 
-&quot;relationships&quot;： &lbrace;
+&quot;relationships&quot;： {
 
-&quot;learner&quot;： &lbrace;
+&quot;learner&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;3400468&quot;，
 
 &quot;type&quot;： &quot;user&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;learningObject&quot;： &lbrace;
+&quot;learningObject&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;course：15067&quot;，
 
 &quot;type&quot;： &quot;learningObject&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;loInstance&quot;： &lbrace;
+&quot;loInstance&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;course：15067_30122&quot;，
 
 &quot;type&quot;： &quot;learningObjectInstance&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;loResourceGrades&quot;： &lbrace;
+&quot;loResourceGrades&quot;： {
 
-&quot;data&quot;： \&lbrack;
+&quot;data&quot;： \[
 
-&lbrace;
+{
 
 &quot;id&quot;： &quot;course：15067_30122_41715_1_3400468&quot;，
 
 &quot;type&quot;： &quot;learningObjectResourceGrade&quot;
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 &quot;id&quot;： &quot;course：1108800_1997400_3400468&quot;，
 
 &quot;type&quot;： &quot;learningObjectInstanceEnrollment&quot;，
 
-&quot;attributes&quot;： &lbrace;
+&quot;attributes&quot;： {
 
 &quot;enrollmentSource&quot;： &quot;SELF_ENROLL&quot;，
 
@@ -853,73 +853,73 @@ https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10
 
 &quot;state&quot;： &quot;PENDING_APPROVAL&quot;
 
-&rbrace;,
+},
 
-&quot;relationships&quot;： &lbrace;
+&quot;relationships&quot;： {
 
-&quot;learner&quot;： &lbrace;
+&quot;learner&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;3400468&quot;，
 
 &quot;type&quot;： &quot;user&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;learningObject&quot;： &lbrace;
+&quot;learningObject&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;course：1108800&quot;，
 
 &quot;type&quot;： &quot;learningObject&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;loInstance&quot;： &lbrace;
+&quot;loInstance&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;course：1108800_1997400&quot;，
 
 &quot;type&quot;： &quot;learningObjectInstance&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;loResourceGrades&quot;： &lbrace;
+&quot;loResourceGrades&quot;： {
 
-&quot;data&quot;： \&lbrack;
+&quot;data&quot;： \[
 
-&lbrace;
+{
 
 &quot;id&quot;： &quot;course：1108800_1997400_2174574_0_3400468&quot;，
 
 &quot;type&quot;： &quot;learningObjectResourceGrade&quot;
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 &quot;id&quot;： &quot;course：2027668_3707328_3400468&quot;，
 
 &quot;type&quot;： &quot;learningObjectInstanceEnrollment&quot;，
 
-&quot;attributes&quot;： &lbrace;
+&quot;attributes&quot;： {
 
 &quot;enrollmentSource&quot;： &quot;MGR_APPROVAL&quot;，
 
@@ -931,73 +931,73 @@ https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10
 
 &quot;state&quot;： &quot;PENDING_APPROVAL&quot;
 
-&rbrace;,
+},
 
-&quot;relationships&quot;： &lbrace;
+&quot;relationships&quot;： {
 
-&quot;learner&quot;： &lbrace;
+&quot;learner&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;3400468&quot;，
 
 &quot;type&quot;： &quot;user&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;learningObject&quot;： &lbrace;
+&quot;learningObject&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;course：2027668&quot;，
 
 &quot;type&quot;： &quot;learningObject&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;loInstance&quot;： &lbrace;
+&quot;loInstance&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;course：2027668_3707328&quot;，
 
 &quot;type&quot;： &quot;learningObjectInstance&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;loResourceGrades&quot;： &lbrace;
+&quot;loResourceGrades&quot;： {
 
-&quot;data&quot;： \&lbrack;
+&quot;data&quot;： \[
 
-&lbrace;
+{
 
 &quot;id&quot;： &quot;course：2027668_3707328_2665897_0_3400468&quot;，
 
 &quot;type&quot;： &quot;learningObjectResourceGrade&quot;
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 &quot;id&quot;： &quot;course：2030067_3709862_3400468&quot;，
 
 &quot;type&quot;： &quot;learningObjectInstanceEnrollment&quot;，
 
-&quot;attributes&quot;： &lbrace;
+&quot;attributes&quot;： {
 
 &quot;enrollmentSource&quot;： &quot;MGR_APPROVAL&quot;，
 
@@ -1009,73 +1009,73 @@ https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10
 
 &quot;state&quot;： &quot;PENDING_APPROVAL&quot;
 
-&rbrace;,
+},
 
-&quot;relationships&quot;： &lbrace;
+&quot;relationships&quot;： {
 
-&quot;learner&quot;： &lbrace;
+&quot;learner&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;3400468&quot;，
 
 &quot;type&quot;： &quot;user&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;learningObject&quot;： &lbrace;
+&quot;learningObject&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;course：2030067&quot;，
 
 &quot;type&quot;： &quot;learningObject&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;loInstance&quot;： &lbrace;
+&quot;loInstance&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;course：2030067_3709862&quot;，
 
 &quot;type&quot;： &quot;learningObjectInstance&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;loResourceGrades&quot;： &lbrace;
+&quot;loResourceGrades&quot;： {
 
-&quot;data&quot;： \&lbrack;
+&quot;data&quot;： \[
 
-&lbrace;
+{
 
 &quot;id&quot;： &quot;course：2030067_3709862_2668467_0_3400468&quot;，
 
 &quot;type&quot;： &quot;learningObjectResourceGrade&quot;
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 &quot;id&quot;： &quot;course：3081896_5749155_3400468&quot;，
 
 &quot;type&quot;： &quot;learningObjectInstanceEnrollment&quot;，
 
-&quot;attributes&quot;： &lbrace;
+&quot;attributes&quot;： {
 
 &quot;enrollmentSource&quot;： &quot;MGR_APPROVAL&quot;，
 
@@ -1087,81 +1087,81 @@ https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10
 
 &quot;state&quot;： &quot;PENDING_APPROVAL&quot;
 
-&rbrace;,
+},
 
-&quot;relationships&quot;： &lbrace;
+&quot;relationships&quot;： {
 
-&quot;learner&quot;： &lbrace;
+&quot;learner&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;3400468&quot;，
 
 &quot;type&quot;： &quot;user&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;learningObject&quot;： &lbrace;
+&quot;learningObject&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;course：3081896&quot;，
 
 &quot;type&quot;： &quot;learningObject&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;loInstance&quot;： &lbrace;
+&quot;loInstance&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;course：3081896_5749155&quot;，
 
 &quot;type&quot;： &quot;learningObjectInstance&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;loResourceGrades&quot;： &lbrace;
+&quot;loResourceGrades&quot;： {
 
-&quot;data&quot;： \&lbrack;
+&quot;data&quot;： \[
 
-&lbrace;
+{
 
 &quot;id&quot;： &quot;course：3081896_5749155_3737554_0_3400468&quot;，
 
 &quot;type&quot;： &quot;learningObjectResourceGrade&quot;
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 &quot;id&quot;： &quot;course：3081896_5749155_3737555_0_3400468&quot;，
 
 &quot;type&quot;： &quot;learningObjectResourceGrade&quot;
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 &quot;id&quot;： &quot;course：2037893_3717940_3400468&quot;，
 
 &quot;type&quot;： &quot;learningObjectInstanceEnrollment&quot;，
 
-&quot;attributes&quot;： &lbrace;
+&quot;attributes&quot;： {
 
 &quot;enrollmentSource&quot;： &quot;MGR_APPROVAL&quot;，
 
@@ -1173,73 +1173,73 @@ https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10
 
 &quot;state&quot;： &quot;PENDING_APPROVAL&quot;
 
-&rbrace;,
+},
 
-&quot;relationships&quot;： &lbrace;
+&quot;relationships&quot;： {
 
-&quot;learner&quot;： &lbrace;
+&quot;learner&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;3400468&quot;，
 
 &quot;type&quot;： &quot;user&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;learningObject&quot;： &lbrace;
+&quot;learningObject&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;course：2037893&quot;，
 
 &quot;type&quot;： &quot;learningObject&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;loInstance&quot;： &lbrace;
+&quot;loInstance&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;course：2037893_3717940&quot;，
 
 &quot;type&quot;： &quot;learningObjectInstance&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;loResourceGrades&quot;： &lbrace;
+&quot;loResourceGrades&quot;： {
 
-&quot;data&quot;： \&lbrack;
+&quot;data&quot;： \[
 
-&lbrace;
+{
 
 &quot;id&quot;： &quot;course：2037893_3717940_3676856_0_3400468&quot;，
 
 &quot;type&quot;： &quot;learningObjectResourceGrade&quot;
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 &quot;id&quot;： &quot;course：3049434_5713130_3400468&quot;，
 
 &quot;type&quot;： &quot;learningObjectInstanceEnrollment&quot;，
 
-&quot;attributes&quot;： &lbrace;
+&quot;attributes&quot;： {
 
 &quot;completionDeadline&quot;： &quot;2020-05-05T18:29:59.000Z&quot;，
 
@@ -1253,73 +1253,73 @@ https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10
 
 &quot;state&quot;： &quot;PENDING_APPROVAL&quot;
 
-&rbrace;,
+},
 
-&quot;relationships&quot;： &lbrace;
+&quot;relationships&quot;： {
 
-&quot;learner&quot;： &lbrace;
+&quot;learner&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;3400468&quot;，
 
 &quot;type&quot;： &quot;user&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;learningObject&quot;： &lbrace;
+&quot;learningObject&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;course：3049434&quot;，
 
 &quot;type&quot;： &quot;learningObject&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;loInstance&quot;： &lbrace;
+&quot;loInstance&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;course：3049434_5713130&quot;，
 
 &quot;type&quot;： &quot;learningObjectInstance&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;loResourceGrades&quot;： &lbrace;
+&quot;loResourceGrades&quot;： {
 
-&quot;data&quot;： \&lbrack;
+&quot;data&quot;： \[
 
-&lbrace;
+{
 
 &quot;id&quot;： &quot;course：3049434_5713130_3693595_0_3400468&quot;，
 
 &quot;type&quot;： &quot;learningObjectResourceGrade&quot;
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 &quot;id&quot;： &quot;course：2001397_3679403_3400468&quot;，
 
 &quot;type&quot;： &quot;learningObjectInstanceEnrollment&quot;，
 
-&quot;attributes&quot;： &lbrace;
+&quot;attributes&quot;： {
 
 &quot;enrollmentSource&quot;： &quot;MGR_APPROVAL&quot;，
 
@@ -1331,73 +1331,73 @@ https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10
 
 &quot;state&quot;： &quot;PENDING_APPROVAL&quot;
 
-&rbrace;,
+},
 
-&quot;relationships&quot;： &lbrace;
+&quot;relationships&quot;： {
 
-&quot;learner&quot;： &lbrace;
+&quot;learner&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;3400468&quot;，
 
 &quot;type&quot;： &quot;user&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;learningObject&quot;： &lbrace;
+&quot;learningObject&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;course：2001397&quot;，
 
 &quot;type&quot;： &quot;learningObject&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;loInstance&quot;： &lbrace;
+&quot;loInstance&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;course：2001397_3679403&quot;，
 
 &quot;type&quot;： &quot;learningObjectInstance&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;loResourceGrades&quot;： &lbrace;
+&quot;loResourceGrades&quot;： {
 
-&quot;data&quot;： \&lbrack;
+&quot;data&quot;： \[
 
-&lbrace;
+{
 
 &quot;id&quot;： &quot;course：2001397_3679403_2635974_0_3400468&quot;，
 
 &quot;type&quot;： &quot;learningObjectResourceGrade&quot;
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 &quot;id&quot;： &quot;course：2037862_3717900_3400468&quot;，
 
 &quot;type&quot;： &quot;learningObjectInstanceEnrollment&quot;，
 
-&quot;attributes&quot;： &lbrace;
+&quot;attributes&quot;： {
 
 &quot;enrollmentSource&quot;： &quot;MGR_APPROVAL&quot;，
 
@@ -1409,73 +1409,73 @@ https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10
 
 &quot;state&quot;： &quot;PENDING_APPROVAL&quot;
 
-&rbrace;,
+},
 
-&quot;relationships&quot;： &lbrace;
+&quot;relationships&quot;： {
 
-&quot;learner&quot;： &lbrace;
+&quot;learner&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;3400468&quot;，
 
 &quot;type&quot;： &quot;user&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;learningObject&quot;： &lbrace;
+&quot;learningObject&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;course：2037862&quot;，
 
 &quot;type&quot;： &quot;learningObject&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;loInstance&quot;： &lbrace;
+&quot;loInstance&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;course：2037862_3717900&quot;，
 
 &quot;type&quot;： &quot;learningObjectInstance&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;loResourceGrades&quot;： &lbrace;
+&quot;loResourceGrades&quot;： {
 
-&quot;data&quot;： \&lbrack;
+&quot;data&quot;： \[
 
-&lbrace;
+{
 
 &quot;id&quot;： &quot;course：2037862_3717900_3676816_0_3400468&quot;，
 
 &quot;type&quot;： &quot;learningObjectResourceGrade&quot;
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&lbrace;
+{
 
 &quot;id&quot;： &quot;course：2037837_3717863_3400468&quot;，
 
 &quot;type&quot;： &quot;learningObjectInstanceEnrollment&quot;，
 
-&quot;attributes&quot;： &lbrace;
+&quot;attributes&quot;： {
 
 &quot;completionDeadline&quot;： &quot;2020-02-29T18:29:59.000Z&quot;，
 
@@ -1489,69 +1489,69 @@ https://learningmanagerstage1.adobe.com/primeapi/v2/enrollments?page\[limit\]=10
 
 &quot;state&quot;： &quot;OTHER&quot;
 
-&rbrace;,
+},
 
-&quot;relationships&quot;： &lbrace;
+&quot;relationships&quot;： {
 
-&quot;learner&quot;： &lbrace;
+&quot;learner&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;3400468&quot;，
 
 &quot;type&quot;： &quot;user&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;learningObject&quot;： &lbrace;
+&quot;learningObject&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;course：2037837&quot;，
 
 &quot;type&quot;： &quot;learningObject&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;loInstance&quot;： &lbrace;
+&quot;loInstance&quot;： {
 
-&quot;data&quot;： &lbrace;
+&quot;data&quot;： {
 
 &quot;id&quot;： &quot;course：2037837_3717863&quot;，
 
 &quot;type&quot;： &quot;learningObjectInstance&quot;
 
-&rbrace;
+}
 
-&rbrace;,
+},
 
-&quot;loResourceGrades&quot;： &lbrace;
+&quot;loResourceGrades&quot;： {
 
-&quot;data&quot;： \&lbrack;
+&quot;data&quot;： \[
 
-&lbrace;
+{
 
 &quot;id&quot;： &quot;course：2037837_3717863_3597363_0_3400468&quot;，
 
 &quot;type&quot;： &quot;learningObjectResourceGrade&quot;
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-&rbrace;
+}
 
-\&rbrack;
+\]
 
-&rbrace;
+}
 
 ## 学习路径注册的上次访问日期 {#api-last-access-date-lp-enrollment}
 
@@ -2067,4 +2067,641 @@ curl -X POST 'https://learningmanagerstage1.adobe.com/ctr/xtsas/<connectionId>/e
 5. 在将`val`设置为`true`或`false`的情况下调用`POST /ctr/xtsas/{connectionId}/enable`以启用或禁用连接。 然后调用`GET /ctr/xtsas`并检查`enabled`标志以确认状态。
 6. 要在以后更改凭据，请对连接ID重复步骤2和3。
 
+## 公共目录搜索API参考
 
+使用Public Catalog Search API可搜索、列出和筛选通过Adobe Learning Manager中的Public Catalog公开的学习对象。 从自定义或无头前端调用API，为未登录的访问者构建目录页面、搜索框、过滤器和课程可用性显示画面。
+
+该API仅返回可通过公共目录找到的学习对象。
+
+### 准备事项
+
+1. 管理员可激活公共目录并选择要公开的目录。
+2. 从&#x200B;**设置** > **公共目录** > **数据传递**&#x200B;复制&#x200B;**搜索服务URL**。 其中包括您的环境、帐户ID和UUID。
+3. 将您前端的域添加到&#x200B;**允许列出的域**。 如果您通过自己的自定义前端或无头前端交付内容，则需要执行此操作。
+
+#### 基本URL和端点
+
+每个端点使用以下基本URL。 从&#x200B;**搜索服务URL**&#x200B;字段中复制它。 不要手工制作。
+
+[https://{host}/almsearch/api/v1/{env}/{accountId}/{uuid](https://{host}/almsearch/api/v1/{env}/{accountId}/{uuid)
+
+| **路径参数** | **类型** | **描述** |
+|----|----|----|
+| 环境 | 字符串 | 环境段，例如stage1。 |
+| 帐户ID | 字符串 | 您的Adobe Learning Manager帐户ID，用字符串形式表示的64位整数。 |
+| uuid | 字符串 | 授权向您的帐户发出请求的标识符。 |
+
+路径区分大小写。 例如，searchfilters为小写。
+
+| **方法** | **路径** | **目的** |
+|----|----|----|
+| POST | /search | 搜索或列出学习对象。 |
+| GET | /filterabledata | 获取您的帐户中可用的筛选器值。 |
+| GET | /learningObjectIds | 列出公共学习对象的ID。 |
+| GET | /loSummary | 获取课程实例的名额和轮候表数据。 |
+| POST | /类别 | 获取目录、推荐角色和推荐产品。 |
+| POST | /searchfilters | 推荐作为访问者类型的目录、技能和标签名称。 |
+
+所有成功的响应均使用HTTP 200。 POST请求需要JSON正文，即使所有字段都是可选的。 发送{}而不是没有正文。 GET请求没有正文。
+
+### Authorization
+
+API不使用持有者令牌。 URL中的帐户ID和UUID对每个请求进行授权。 如果UUID与帐户配置不匹配，则大多数端点会返回HTTP 401。
+
+将UUID视为机密：
+
+* 请勿将URL提交到公共资料库。
+* 从日志和共享示例中删除UUID。
+* 如果您从浏览器代码调用该API，则任何查看您页面的人都可以看到该URL。 当您需要保持URL私密时，请从服务器调用API。
+
+API未定义速率限制响应。 您的部署可以应用其他访问控制，例如允许的域。
+
+### 请求和响应惯例
+
+| **约定** | **详细信息** |
+|----|----|
+| 请求标头 | 根据POST请求发送Content-Type： application/json。 发送接受：所有请求上的application/json。 |
+| 响应编码 | JSON，UTF-8。 |
+| ID | ID是字符串。 |
+| 阵列 | 集合作为不同值的数组返回，没有保证的顺序。 |
+| 空值 | 大多数响应会忽略没有值的属性。 通常不会忽略空数组以及对象。 |
+| 未知请求字段 | 未知的顶级字段将被忽略。 filters.term、filters.terms和filters.range中的未知键返回错误。 |
+| 示例 | 本参考中的示例使用合成数据。 |
+
+并非每个学习对象都包含每个字段。 示例中的字段不能保证每个响应都包含该字段。
+
+### API返回的学习对象
+
+仅当满足以下所有条件时，`Search`、`learningObjectIds`和`categories`中的推荐数据才返回学习对象：
+
+* 它可以提供课程、学习路径、认证或工作辅助。
+* 已发布并开放供注册，或以其他方式处于活动状态。
+* 它属于已启用且为公共的目录。 如果默认目录已启用且为公共目录，则您帐户中的所有学习对象均符合此条件。
+* 可通过您的帐户的&#x200B;**公共目录**&#x200B;使用它。
+
+响应将内部值平移为公共值。 学习路径显示为learningProgram，所有符合条件的状态显示为&#x200B;**已发布**。
+
+其他端点使用不同的范围，其部分对此进行了说明。
+
+### POST/search
+
+搜索公共学习对象。 如果查询为null、省略或空，终结点将改为列出学习对象。
+
+```
+POST {baseUrl}/search?page=0&size=10\
+Content-Type: application/json
+```
+
+#### 查询参数
+
+| **名称** | **类型** | **默认值** | **描述** |
+|----|----|----|----|
+| 页面 | 整数 | 0 | 从零开始的页码。 偏移量为页面*大小。 |
+| 大小 | 整数 | 10 | 每页的结果数。 最大值为1000。 |
+
+此端点使用偏移分页。 由于后端结果窗口限制，超深页面可能会失败。
+
+#### 请求正文
+
+| **字段** | **类型** | **必填** | **描述** |
+|----|----|----|----|
+| 查询 | 字符串 | 否 | 要搜索的文本。 如果为空或省略，终结点将列出学习对象。 |
+| 过滤器 | 对象 | 否 | 要应用的筛选器。 不发送{}筛选器。 请参阅[筛选器](https://word-edit.officeapps.live.com/we/wordeditorframe.aspx?new=1&ui=en-US&rs=en-US&mscc=1&hid=70F851A2-90AA-0001-383D-04A932A38E59&wopisrc=https%3A%2F%2Fadobe.sharepoint.com%2Fsites%2FD-ALP%2F_vti_bin%2Fwopi.ashx%2Ffiles%2Fbdc33f847de7467794be30f88524d995&wdenableroaming=1&jsapi=1&jsapiver=inline&corrid=4f2836e3-4a21-a03e-e084-535bf4331d78&usid=4f2836e3-4a21-a03e-e084-535bf4331d78&newsession=1&sftc=1&uih=sharepointcom&uihit=docaspx-inline&muv=1&ats=PairwiseBroker&cac=1&sams=1&mtf=1&sfp=1&sdp=1&hch=1&hwfh=1&dchat=1&afdflight=63&sc=%7B%22pmo%22%3A%22https%3A%2F%2Fadobe.sharepoint.com%22%2C%22pmshare%22%3Atrue%7D&wdlcid=en-US&ctp=LeastProtected&rct=Normal&csiro=1&wdredirectionreason=Unified_SingleFlush&wdorigin=Other#filters)。 |
+| 排序 | 对象 | 否 | 排序顺序。 请参阅[排序](https://word-edit.officeapps.live.com/we/wordeditorframe.aspx?new=1&ui=en-US&rs=en-US&mscc=1&hid=70F851A2-90AA-0001-383D-04A932A38E59&wopisrc=https%3A%2F%2Fadobe.sharepoint.com%2Fsites%2FD-ALP%2F_vti_bin%2Fwopi.ashx%2Ffiles%2Fbdc33f847de7467794be30f88524d995&wdenableroaming=1&jsapi=1&jsapiver=inline&corrid=4f2836e3-4a21-a03e-e084-535bf4331d78&usid=4f2836e3-4a21-a03e-e084-535bf4331d78&newsession=1&sftc=1&uih=sharepointcom&uihit=docaspx-inline&muv=1&ats=PairwiseBroker&cac=1&sams=1&mtf=1&sfp=1&sdp=1&hch=1&hwfh=1&dchat=1&afdflight=63&sc=%7B%22pmo%22%3A%22https%3A%2F%2Fadobe.sharepoint.com%22%2C%22pmshare%22%3Atrue%7D&wdlcid=en-US&ctp=LeastProtected&rct=Normal&csiro=1&wdredirectionreason=Unified_SingleFlush&wdorigin=Other#sort)。 |
+| lang | 字符串数组 | 否 | 响应文本的有序区域设置首选项，例如[“en_US”、“fr_FR”]。 |
+| queryMatchType | 字符串 | 否 | 设置phrase_prefix以匹配短语的开头，这适合预先输入。 任何其他值，或者没有值，均使用缺省策略。 |
+| includeOrQueryInSearch | 布尔值 | 否 | 默认值true。 扩展默认文本匹配，以便也显示与某些单词匹配的结果。 在列表模式下或使用phrase_prefix时无效。 |
+
+**文本搜索。** 文本查询会跨区域设置搜索本地化的名称和描述，包括技能和目录名称。 名称匹配项排名高于说明匹配项。
+
+**本地化。** lang在响应中选择文本的语言。 它不限制可以匹配的本地化字段。 API会按顺序比较每个首选项的前两个字母，并回退到第一个可用的非空值。 本地化的字段可以是空字符串。 对于概述和详细说明，缺省区域设置为en_US。
+
+#### 排序
+
+| **字段** | **类型** | **描述** |
+|----|----|----|
+| name | 字符串 | 要作为排序依据的字段。 dateCreated和publishDate支持创建日期和发布日期的别名。 |
+| 订购 | 字符串 | asc或desc，不区分大小写。 |
+
+如果忽略排序，文本搜索将按相关性顺序返回结果。 只有publishDate和dateCreated是记录的排序字段。 不会验证其他字段，不受支持的字段或无效的顺序可能会导致请求失败。
+
+#### 过滤器
+
+所有筛选键均区分大小写。
+
+| **字段** | **类型** | **组合** |
+|----|----|----|
+| 条款 | 对象：字符串数组→筛选键 | 或者在钥匙内。 以及跨密钥。 |
+| 术语 | 对象：筛选键→字符串 | 单值筛选器。 |
+| 范围 | 对象：范围对象数组→筛选键 | 或相同键的范围之间。 以及跨密钥。 |
+
+**filters.terms keys**
+
+所有值都是字符串数组，包括数字ID和级别。
+
+| **密钥** | **值和行为** |
+|----|----|
+| loType | 课程，学习计划，认证，工作辅助。 |
+| loId | 最多&#x200B;**25**&#x200B;个键入的ID，例如课程：101。 可以接受空的ID，但可以匹配多个类型。 未知ID不返回错误。 他们什么都不匹配。 |
+| 标记 | 确切的标签字符串。 |
+| 作者 | 作者&#x200B;**ID**，无显示名称。 |
+| deliveryType | 教室、虚拟教室、混合、自学、活动。 |
+| loSkillName | 确切的技能名称。 |
+| loSkillLevels | 技能级别ID字符串。 |
+| catalogNames | 目录名称。 仅启用的目录匹配。 未知名称不匹配任何内容。 |
+| 城市 | 确切的城市名称。 响应字段命名为“city”。 |
+| 可用性 | seatAvailable、waitlistAvailable。 多个值与OR结合使用。 教室、虚拟教室和混合课程必须包含一个带有标记的实例。 其他学习对象通过此过滤器。 |
+| recommendationRoleNames | 确切的建议角色名称。 |
+| recommendationProductNames | 确切的建议产品名称。 |
+| recommendationRoleLevels | 推荐角色级别字符串。 |
+| recommendationProductLevels | 建议产品级别字符串。 |
+
+角色和产品名称及级别将分别过滤。 名称和级别上的筛选并不意味着级别属于该名称。
+
+**筛选器。术语密钥**
+
+| **密钥** | **值** | **行为** |
+|----|----|----|
+| enrollmentDeadlinePassed | 字符串“true”或“false” | 尽管名称如此，“true”仍然会保留最新注册截止日期未过期或无截止日期的学习对象。 “false”不添加任何限制。 发送字符串，而不是JSON布尔值。 |
+
+**筛选器。范围键**
+
+每个范围对象都有可选的字符串字段gt、gte、lt和lte。 这些值是包含下限和上限的独占值。
+
+| **密钥** | **绑定格式** |
+|----|----|
+| duration | 数字字符串，其单位与持续时间响应字段的单位相同。 |
+| 发布日期 | 日期 — 时间字符串。 |
+| dateCreated | 日期 — 时间字符串。 |
+| averageRating | 0-5比例的数字字符串，例如“4.5”。 |
+| ratingsCount | 数字字符串。 |
+| 价格 | 数字字符串。 该API不提供货币或转换货币。 |
+| sessionStartTime | 日期时间字符串，与会话开始时间匹配。 |
+| sessionEndTime | 日期时间字符串，与会话结束时间匹配。 |
+
+**日期 — 时间格式：** yyyy-MM-dd&#39;T&#39;HH:mm:ss.SSS&#39;Z&#39;，例如2026-11-01T00:00:00.000Z。 使用UTC。
+
+**范围规则**
+
+* 每个范围最多使用一个下限（gt或gte）和一个上限（lt或lte）。 不要将gt与gte结合，或将lt与lte结合。
+* 会话范围需要&#x200B;**同时需要**&#x200B;个sessionStartTime和sessionEndTime，每个都有一个非空范围对象。
+* 会话开始边界不能早于当天开始(UTC)。
+* 当您提供开始下限时，到最新结束范围的范围不能为负数，并且不能超过&#x200B;**366个日历日**。
+
+#### 示例请求
+
+```
+BASE_URL='https://search.example.com/almsearch/api/v1/stage1/950001/REPLACE_WITH_UUID'
+curl --request POST "$BASE_URL/search?page=0&size=10" 
+--header 'Content-Type: application/json' 
+--header 'Accept: application/json' 
+--data '{
+"query": "leadership",
+"lang": ["en_US"],
+"queryMatchType": "phrase_and_match",
+"includeOrQueryInSearch": true,
+"filters": {
+"terms": {
+"loType": ["course"],
+"deliveryType": ["Self Paced"]
+},
+"range": {
+"averageRating": [{"gte": "4.0"}]
+}
+},
+"sort": {"name": "publishDate", "order": "desc"}
+}'
+```
+
+若要列出学习对象，请将`{"filters":{},"lang":["en_US"]}`发送到同一URL。
+
+#### 响应
+
+| **字段** | **类型** | **描述** |
+|----|----|----|
+| 个结果 | PublicSearchResponse数组 | 当前页。 []（如果没有任何匹配项）。 |
+| 请求 | 对象 | 服务解释了该请求（包括默认值）。 它不一定与您发送的内容相同。 |
+| 自己 | 字符串 | 当前页面的绝对URL。 |
+| next | 字符串 | 下一页的URL。 当页面包含的结果比大小少时省略。 完整的最后一页仍然可以包含next ，并且后续页不会返回任何结果。 |
+| 计数 | 整数 | 匹配项的总数，而不是页面长度。 对于非常大的结果集，合计可以是近似的。 |
+
+要获取下一页，请将具有相同正文的&#x200B;**POST请求**&#x200B;发送到下一个URL。 请勿发送GET请求。 下一个URL保留页面和大小，不保留其他查询参数。
+
+```
+{
+"results": [
+{
+"loId": "course:101",
+"loType": "course",
+"status": "Published",
+"name": "Leadership foundations",
+"briefDescription": "Build leadership skills.",
+"deliveryType": "Self Paced",
+"duration": 3600,
+"authors": ["Example Author"],
+"tags": ["leadership"],
+"catalogInfo": [{"id": "10", "name": "Default Catalog"}]
+}
+],
+"request": {
+"filters": {},
+"lang": ["en_US"],
+"includeOrQueryInSearch": true
+},
+"self": "<https://search.example.com/almsearch/api/v1/stage1/950001/REPLACE_WITH_UUID/search?page=0&size=10>",
+"count": 1
+}
+```
+
+### GET/filterabledata
+
+返回存在于您帐户中的筛选器值。 使用它来构建筛选器控件。 它不是以搜索查询为条件。 它不需要参数，也不分页。
+
+`GET {baseUrl}/filterableData`
+
+`curl "$BASE_URL/filterableData" --header 'Accept: application/json'`
+
+#### 响应
+
+| **字段** | **类型** | **描述** |
+|----|----|----|
+| 条款 | 对象：字符串数组→筛选键 | 可用的多值过滤器。 |
+| 范围 | 对象：字符串数组→筛选键 | 存在的不同值。 这些不是最小和最大界限或预定义时段。 |
+| 术语 | 对象：字符串数组→筛选键 | 可用的单值筛选器数据。 |
+
+每个筛选器最多可返回&#x200B;**1000**&#x200B;个不同的值。 没有值的筛选器不存在。 terms.availability始终包含seatAvailable和waitlistAvailable。 range.averageRating值使用小数点0-5的比例。
+
+```
+{
+"terms": {
+"loType": ["course", "learningProgram"],
+"deliveryType": ["Self Paced"],
+"tags": ["leadership"],
+"catalogNames": ["Default Catalog"],
+"loId": ["course:101", "learningProgram:102"],
+"availability": ["seatAvailable", "waitlistAvailable"]
+},
+"range": {
+"duration": ["3600"],
+"averageRating": ["4.5"],
+"ratingsCount": ["12"]
+},
+"term": {}
+}
+```
+
+**重要提示：**&#x200B;不要直接将每个返回的Facet值传递到/search筛选器。 特别是，“作者”值是显示名称，但“作者”搜索过滤器需要作者ID。 Enrollment-deadline值是截止日期，而不是enrollmentDeadlinePassed筛选器预期的“true”和“false”字符串。
+
+如果UUID无效，则终结点返回带有{}的HTTP 401。
+
+### GET/learningObjectIds
+
+列出公共学习对象的已键入ID。 它不需要参数，也不分页。
+
+`GET {baseUrl}/learningObjectIds`
+
+`bash`
+
+`curl "\$BASE_URL/learningObjectIds" --header 'Accept: application/json'`
+
+#### 响应
+
+| **字段** | **类型** | **描述** |
+|----|----|----|
+| loId | 字符串数组 | 独特类型ID，例如course：101、learningProgram：102、certification：103和jobAid：104。 []（如果没有）。 |
+
+终结点最多可返回&#x200B;**10,000**&#x200B;个ID，因此不保证它是完整的导出。 不保证任何订购。
+
+```
+{
+"loIds": ["course:101", "learningProgram:102", "jobAid:104"]
+}
+```
+
+### GET/loSummary
+
+返回课程每个实例的名额和轮候表数据。
+
+`GET {baseUrl}/loSummary?loId=course%3A101`
+
+| **查询参数** | **类型** | **必填** | **描述** |
+|----|----|----|----|
+| loId | 字符串 | 是 | 课程的键入ID，例如course：101。 API使用最后一个冒号后面的部分作为课程ID。 |
+
+```
+curl --get "$BASE_URL/loSummary"
+--data-urlencode 'loId=course:101'
+--header 'Accept: application/json'
+```
+
+#### 响应
+
+| **字段** | **类型** | **描述** |
+|----|----|----|
+| 个结果 | LOSummaryResponseEntity的数组 | 最多&#x200B;**1000**&#x200B;个实例摘要。 未分页。 |
+| 计数 | 整数 | 匹配项总数。 可超过返回的条目数。 |
+
+```
+{
+"results": [
+{
+"instanceId": "201",
+"courseId": "101",
+"accountId": "950001",
+"seatConsumed": 15,
+"seatLimit": 20,
+"waitlistLimit": null,
+"waitlistCount": 0,
+"seatAvailable": true,
+"waitlistAvailable": true
+}
+],
+"count": 1
+}
+```
+
+如果未匹配任何内容，则响应为`{"results":[],"count":0}`。 如果忽略loId，终结点将返回HTTP 400。 如果UUID无效，则返回带有`{"results":null,"count":0}`的HTTP 401。
+
+此端点检查UUID、帐户和课程。 它不检查课程本身是否可通过“公共目录”访问。 使用`search`查找公共课程。
+
+具有空正文或部分正文的HTTP 200响应并不总是能够证明每次查找都成功。
+
+### POST/类别
+
+获取目录、推荐角色和推荐产品。
+
+```
+POST {baseUrl}/categories
+Content-Type: application/json
+```
+
+#### 请求正文
+
+| **字段** | **类型** | **默认值** | **描述** |
+|----|----|----|----|
+| includeCatalogInfo | 布尔值 | false | 包括目录。 |
+| includeRecommendationRoles | 布尔值 | false | 包括推荐角色。 |
+| includeRecommendationProducts | 布尔值 | false | 包括推荐产品。 |
+| catalogIds | 字符串数组 | 无 | 仅返回这些目录，例如[“10”、“11”]。 |
+| roleIds | 字符串数组 | 无 | 仅返回这些角色。 接受“923”或“recommendationRole：924”。 |
+| productIds | 字符串数组 | 无 | 仅返回这些产品。 接受“23”或“recommendationProduct：24”。 |
+| lang | 字符串 | 无 | 已接受，但当前不更改响应。 |
+| 页面 | 整数 | 0 | 从零开始的页面，单独应用于不按ID筛选的每个类别列表。 |
+| 大小 | 整数 | 10 | 每个类别列表的页面大小，而不是整个响应的页面大小。 |
+
+要了解的行为：
+
+* {}返回{}。 ID列表不会打开其包含标志。 也设置旗帜。
+* 非空ID列表&#x200B;**会绕过其类别的分页**，最多可包含10,000个条目。 空列表表示没有ID筛选器。
+* 对于角色和产品ID，API使用最后一个冒号之后的部分，并且仅当该部分为数字部分时。 它会放弃无效的条目。 仅包含无效ID的非空列表不返回任何条目。 它不会回退到未过滤的列表。
+* 响应顺序不遵循请求顺序。
+
+#### 示例请求
+
+```
+{
+"includeRecommendationRoles": true,
+"includeRecommendationProducts": true,
+"includeCatalogInfo": true,
+"catalogIds": ["10"],
+"roleIds": ["recommendationRole:923"],
+"productIds": ["recommendationProduct:23"],
+"lang": "en_US",
+"page": 0,
+"size": 10
+}
+```
+
+#### 响应
+
+| **字段** | **类型** | **描述** |
+|----|----|----|
+| catalogInfo | CatalogInfo数组 | 仅在请求时存在，并且非空。 已启用，仅限公共目录。 |
+| recommendationRoles | RecommendationRoleInfo数组 | 仅在请求时存在，并且非空。 |
+| 推荐产品 | RecommendationRoleInfo数组 | 仅在请求时存在，并且非空。 与角色形状相同。 |
+
+角色和产品来自可通过“公共目录”查看的学习对象。 如果没有ID筛选器，则条目将具有名称和级别，并且没有ID。 使用ID筛选器，ID将作为`recommendationRole`返回：<id> 和`recommendationProduct`：<id>. 每个角色都会收到一组相同的帐户级别。 不会按角色名称映射级别。 这同样适用于产品。
+
+```
+{
+"catalogInfo": [
+{"id": "10", "name": "Leadership", "description": "Leadership learning"}
+],
+"recommendationRoles": [
+{"id": "recommendationRole:923", "name": "Manager", "levels": ["1", "2"]}
+],
+"recommendationProducts": [
+{"id": "recommendationProduct:23", "name": "Example Product", "levels": ["1"]}
+]
+}
+```
+
+如果没有条目，则响应为{}。 如果UUID无效，则终结点返回HTTP 401。 意外失败返回带有{}的HTTP 500。
+
+```
+curl --request POST "$BASE_URL/categories"
+--header 'Content-Type: application/json'
+--data '{"includeCatalogInfo":true,"page":0,"size":10}'
+```
+
+### POST/searchfilters
+
+建议作为访问者类型的目录、技能和标签名称。 但不搜索学习对象。
+
+```
+POST {baseUrl}/searchfilters
+Content-Type: application/json
+```
+
+#### 请求正文
+
+| **字段** | **类型** | **默认值** | **描述** |
+|----|----|----|----|
+| 查询 | 字符串 | 无 | 到目前为止已键入的文本。 如果为null或为空，则终结点返回带有{}的HTTP 200。 服务将小写并修剪查询。 |
+| filterLoType | 字符串 | 无 | 查询具有值时为必需。 目录、技能、标签或逗号分隔的组合。 不区分大小写。 |
+| 大小 | 整数 | 10 | 每个类型&#x200B;**最大匹配获取的**，而不是总响应长度。 |
+
+重复类型将被删除。 至少保留一个有效类型时，将忽略未知类型。 如果没有剩余的有效类型，则终结点返回带有{}的HTTP 500。 对于非空查询，如果filterLoType缺失或为空，则终结点返回HTTP 400。
+
+请勿依赖仅包含空格的查询，使其行为类似于空字符串。
+
+#### 响应
+
+| **字段** | **类型** | **描述** |
+|----|----|----|
+| 目录 | 字符串数组 | 目录名称。 仅当您请求目录时提供。 |
+| 技能 | 字符串数组 | 技能名称。 仅当您请求技能时提供。 |
+| 标记 | 字符串数组 | 标记名称。 仅当您请求标记时存在。 |
+
+请求的不匹配类型返回[]。 将忽略您未请求的类型。 结果是名称，而不是ID。 服务限制在删除重复名称之前按大小匹配，因此您可以获得比大小更少的不同名称。 不提供排序、计数或分页。
+
+匹配使用键入的短语的开始。 目录名称来自启用的公共目录。 技能和标签不限于当前搜索中的学习对象。
+
+```
+curl --request POST "$BASE_URL/searchfilters"
+--header 'Content-Type: application/json'
+--data '{"query":"lead","filterLoType":"catalog,skill,tag","size":10}'
+```
+
+```
+{
+"catalogs": ["Leadership"],
+"skills": ["Leadership fundamentals"],
+"tags": ["leadership"]
+}
+```
+
+### 响应架构
+
+#### PublicSearchResponse
+
+不包含值的字段将被忽略。 显示的字段取决于学习对象类型及其数据。
+
+| **字段** | **类型** | **描述** |
+|----|----|----|
+| loId | 字符串 | 键入的ID，\&lt;loType\>：\&lt;id\>。 |
+| loType | 字符串 | 课程、学习计划、认证或工作辅助。 |
+| 学习 | 字符串 | 已发布。 |
+| name | 字符串 | 本地化的名称。 可以为空字符串。 |
+| 描述 | 字符串 | 本地化概述，适用于课程、学习路径和认证。 未填充工作辅助。 |
+| briefDescription | 字符串 | 本地化的简短描述。 可以为空字符串。 |
+| deliveryType | 字符串 | 教室、虚拟教室、混合、自学或活动。 未更改地返回未知的原始值。 |
+| duration | 整数 | 持续时间，无单位转换。 |
+| 发布日期 | 字符串 | 发布日期。 |
+| dateCreated | 字符串 | 创建日期。 |
+| 作者 | 字符串数组 | 作者显示名称。 []（如果没有）。 作者筛选器使用ID。 |
+| 标记 | 字符串数组 | 标签，用于课程和工作辅助。 |
+| loSkillName | 字符串数组 | 技能名称。 |
+| loSkillLevels | 字符串数组 | 技能级别ID，而不是显示标签。 |
+| averageRating | 编号 | 课程和学习路径的平均评分。 请参阅[使用说明](https://word-edit.officeapps.live.com/we/wordeditorframe.aspx?new=1&ui=en-US&rs=en-US&mscc=1&hid=70F851A2-90AA-0001-383D-04A932A38E59&wopisrc=https%3A%2F%2Fadobe.sharepoint.com%2Fsites%2FD-ALP%2F_vti_bin%2Fwopi.ashx%2Ffiles%2Fbdc33f847de7467794be30f88524d995&wdenableroaming=1&jsapi=1&jsapiver=inline&corrid=4f2836e3-4a21-a03e-e084-535bf4331d78&usid=4f2836e3-4a21-a03e-e084-535bf4331d78&newsession=1&sftc=1&uih=sharepointcom&uihit=docaspx-inline&muv=1&ats=PairwiseBroker&cac=1&sams=1&mtf=1&sfp=1&sdp=1&hch=1&hwfh=1&dchat=1&afdflight=63&sc=%7B%22pmo%22%3A%22https%3A%2F%2Fadobe.sharepoint.com%22%2C%22pmshare%22%3Atrue%7D&wdlcid=en-US&ctp=LeastProtected&rct=Normal&csiro=1&wdredirectionreason=Unified_SingleFlush&wdorigin=Other#usage-notes)。 |
+| ratingsCount | 整数 | 课程和学习路径的评分数。 |
+| thumbnailImageUrl | 字符串 | 缩略图URL。 |
+| loInstances | [LOInstance](https://word-edit.officeapps.live.com/we/wordeditorframe.aspx?new=1&ui=en-US&rs=en-US&mscc=1&hid=70F851A2-90AA-0001-383D-04A932A38E59&wopisrc=https%3A%2F%2Fadobe.sharepoint.com%2Fsites%2FD-ALP%2F_vti_bin%2Fwopi.ashx%2Ffiles%2Fbdc33f847de7467794be30f88524d995&wdenableroaming=1&jsapi=1&jsapiver=inline&corrid=4f2836e3-4a21-a03e-e084-535bf4331d78&usid=4f2836e3-4a21-a03e-e084-535bf4331d78&newsession=1&sftc=1&uih=sharepointcom&uihit=docaspx-inline&muv=1&ats=PairwiseBroker&cac=1&sams=1&mtf=1&sfp=1&sdp=1&hch=1&hwfh=1&dchat=1&afdflight=63&sc=%7B%22pmo%22%3A%22https%3A%2F%2Fadobe.sharepoint.com%22%2C%22pmshare%22%3Atrue%7D&wdlcid=en-US&ctp=LeastProtected&rct=Normal&csiro=1&wdredirectionreason=Unified_SingleFlush&wdorigin=Other#loinstance)的数组 | 实例，适用于课程、学习路径和认证。 工作辅助中省略。 |
+| catalogInfo | [CatalogInfo](https://word-edit.officeapps.live.com/we/wordeditorframe.aspx?new=1&ui=en-US&rs=en-US&mscc=1&hid=70F851A2-90AA-0001-383D-04A932A38E59&wopisrc=https%3A%2F%2Fadobe.sharepoint.com%2Fsites%2FD-ALP%2F_vti_bin%2Fwopi.ashx%2Ffiles%2Fbdc33f847de7467794be30f88524d995&wdenableroaming=1&jsapi=1&jsapiver=inline&corrid=4f2836e3-4a21-a03e-e084-535bf4331d78&usid=4f2836e3-4a21-a03e-e084-535bf4331d78&newsession=1&sftc=1&uih=sharepointcom&uihit=docaspx-inline&muv=1&ats=PairwiseBroker&cac=1&sams=1&mtf=1&sfp=1&sdp=1&hch=1&hwfh=1&dchat=1&afdflight=63&sc=%7B%22pmo%22%3A%22https%3A%2F%2Fadobe.sharepoint.com%22%2C%22pmshare%22%3Atrue%7D&wdlcid=en-US&ctp=LeastProtected&rct=Normal&csiro=1&wdredirectionreason=Unified_SingleFlush&wdorigin=Other#cataloginfo)的数组 | 包含学习对象的目录。 |
+| 城市 | 字符串数组 | 城市，比如课程。 属性名称是单数的。 |
+| recommendationRoles | 对象数组 | 推荐角色：ID、名称、级别。 如果为空，则省略。 |
+| 推荐产品 | 对象数组 | 推荐产品：ID、名称、级别。 如果为空，则省略。 |
+
+在`recommendationRoles`和`recommendationProducts`中，名称和级别未配对。 每个名称都会收到该学习对象的合并级别集。 不要使用包含Null的ID，如`recommendationRole:null`。
+
+#### LOInstance
+
+| **字段** | **类型** | **描述** |
+|----|----|----|
+| ID | 字符串 | 实例ID。 |
+| name | 字符串 | 实例名称。 |
+| 学习 | 字符串 | 活动、已停用或已删除。 |
+| 价格 | 编号 | 学习对象的价格，在每一个实例上重复。 并非每个实例都采用单独的价格。 |
+
+#### LOSummaryResponseEntity
+
+| **字段** | **类型** | **描述** |
+|----|----|----|
+| 实例ID | 字符串 | 实例ID。 |
+| 课程ID | 字符串 | 课程ID |
+| 帐户ID | 字符串 | 帐户ID。 |
+| seatConsumed | 整数 | 使用的座位。 如果没有，则为0。 |
+| seatLimit | 整数或null | 始终返回。 null表示无限制。 |
+| waitlistLimit | 整数或null | 始终返回。 null表示无限制。 |
+| waitlistCount | 整数 | 轮候学习者人数。 如果没有，则为0。 |
+| seatAvailable | 布尔值 | 是否有名额。 如果未知，则省略。 |
+| waitlistAvailable | 布尔值 | 轮候表是否接受学习者。 如果未知，则省略。 |
+
+#### CatalogInfo
+
+| **字段** | **类型** | **描述** |
+|-------------|----------|----------------------------------------------------|
+| ID | 字符串 | 目录ID。 |
+| name | 字符串 | 目录名称。 |
+| 描述 | 字符串 | 目录描述。 仅由`categories`返回。 |
+
+#### RecommendationRoleInfo和RecommendationProductInfo
+
+两者都在`categories`响应中使用此架构。
+
+| **字段** | **类型** | **描述** |
+|----|----|----|
+| ID | 字符串 | 前缀ID。 仅当您按ID筛选时返回。 |
+| name | 字符串 | 角色或产品名称。 |
+| 色阶 | 字符串数组 | 类别的全帐户不同级别。 可以为空。 |
+
+### 错误数
+
+API不会针对每个故障使用一种错误格式。 某些故障返回JSON错误对象，某些故障返回空响应对象，而某些故障返回纯HTTP 401响应，其正文取决于服务器。
+
+#### 错误对象
+
+| **字段** | **类型** | **描述** |
+|----|----|----|
+| 学习 | 字符串 | 状态名称，例如BAD_REQUEST或UNAUTHORIZED。 HTTP状态代码为实际状态。 |
+| 代码 | 字符串 | 可选错误代码。 |
+| 标题 | 字符串 | 摘要。 |
+| 细节 | 字符串 | 可选详细信息。 |
+| source | 对象 | 可选。 {&quot;info&quot;：&quot;\&lt;parameterName\>&quot;}。 |
+
+```
+{
+"status": "BAD_REQUEST",
+"code": "SIZE_ERROR",
+"title": "Page size exceeded",
+"detail": "The max supported value for the page size is 1000"
+}
+```
+
+#### 失败
+
+| **原因** | **HTTP状态** | **响应** |
+|----|----|----|
+| 缺少正文、JSON格式错误或字段类型错误 | 400 | 错误对象，标题无效请求正文。 |
+| /loSummary上缺少loId | 400 | Error对象，title缺少参数，source.info设置为loId。 |
+| /search上的大小超过1000 | 400 | 错误对象，代码SIZE_ERROR，超过标题页面大小。 |
+| filters.terms.loId中的值超过25个 | 400 | 错误对象，代码SIZE_ERROR，标题loId过多。 |
+| filters.term、filters.terms或filters.range中的未知键 | 400 | 错误对象，代码UNSUPPORTED_FILTER。 |
+| 无效的日期或会话范围 | 400 | 错误对象。 某些故障设置了代码RANGE_ERROR。 |
+| 其他无效的输入，如非数字查询参数或无效的排序 | 400 | 错误对象，标题一般错误。 检查您的输入。 |
+| /searchfilters上没有filterLoType的非空查询 | 400 | 纯错误。 主体取决于服务器。 |
+| /search、/categories或/searchfilters上的UUID无效 | 401 | 纯错误。 主体取决于服务器。 |
+| /filterabledata上的UUID无效 | 401 | {} |
+| /loSummary上的UUID无效 | 401 | {&quot;results&quot;:null，&quot;count&quot;：0} |
+| /searchfilters请求没有有效类型 | 500 | {} |
+| /categories或/searchfilters上出现意外失败 | 500 | {} |
+| 在服务内失败的查找 | 通常为200 | 为空或部分正文。 |
+
+客户端不应要求每个非2xx正文与错误对象匹配。 在请求到达API之前出现的错误（如路由和内容协商错误）可以返回其他主体。
+
+### 缓存
+
+除`learningObjectIds`之外，每个终结点的响应都可以缓存到服务器上。 默认情况下，缓存响应持续约15分钟。 因此，您在Adobe Learning Manager中所做的更改可能需要一些时间才能在API响应中显示。
+
+| **端点** | **具有相同缓存响应的请求共享缓存响应** |
+|-----------------|-----------------------------------------------------------|
+| /search | 帐户、请求正文、页面和大小。 |
+| /filterabledata | 帐户。 |
+| /loSummary | 帐户和loId。 |
+| /类别 | UUID和请求正文，**除了页面**。 |
+| /searchfilters | uuid和请求正文。 |
+
+### API限制
+
+| **项** | **限制** |
+|----|----|
+| 搜索大小 | 1000 |
+| filters.terms.loId值 | 25 |
+| 会话范围范围 | 366个日历日 |
+| 每个筛选器的filterableData值 | 1000 |
+| learningObjectIds IDs | 10,000 |
+| loSummary条目 | 1000 |
+| 类别按ID筛选或未筛选的类别条目 | 10,000 |
+| 搜索筛选器大小默认值 | 10，每个类型 |
+
+没有终结点返回完全导出游标。 请勿使用这些端点导出所有学习对象。
+
+### 使用情况建议
+
+* **不支持的筛选器。** 请勿使用catalogLabelIds、andOfOrTerms或compositeMatch。 它们不受支持。
+* **评分等级。** averageRating筛选器和filterableData使用0-5的比例。 搜索结果中的averageRating值可能未使用相同的比例。
+* **计数。** count可以大于响应返回的项目数。 该API将跳过无法分析的项。
+* **结果为空。** 空结果并不总是证明什么都不匹配。 如果查找失败，则使用HTTP 200可能会产生空结果。
+* **未填充的字段。** 当前不返回bannerImageUrl、catalogLabels以及实例上的注册和完成截止日期等字段。 不要再依靠它们了。
+* **环境区段。** env是路径的一部分，但它不会更改API返回的数据。
+* **服务URL和域。** 使用&#x200B;**数据传递**&#x200B;部分中的&#x200B;**搜索服务URL**。 只有&#x200B;**允许列出的域**&#x200B;中的域可以从前端调用端点。

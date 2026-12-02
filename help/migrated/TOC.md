@@ -3,9 +3,9 @@ user-guide-title: Adobe Learning Manager 指南
 breadcrumb-title: Learning Manager
 user-guide-description: Adobe Learning Manager 的文档
 nudge: true
-source-git-commit: b41600793d54a08999e5e4aacf29840dd4365b33
+source-git-commit: f00d2be7e631c4c16cde39f504897731a12acd37
 workflow-type: tm+mt
-source-wordcount: '1946'
+source-wordcount: '1941'
 ht-degree: 31%
 ---
 
@@ -433,7 +433,6 @@ ht-degree: 31%
   * [如何在Experience League时提交支持票证](/help/migrated/how-to-submit-support-ticket.md)
   * [在Adobe Learning Manager中创建试用帐户](/help/migrated/create-trial-account.md)
 * API更改 {#api-changes}
-  * [增量用户报告（作业API）](/help/migrated/incremental-user-report.md)
   * [2026年12月版中的API更改](/help/migrated/api-changes-dec-2026.md)
   * [2026年9月版中的API更改](/help/migrated/api-changes-sep-2026.md)
   * [2026年8月版中的API更改](/help/migrated/api-changes-august-2026.md)

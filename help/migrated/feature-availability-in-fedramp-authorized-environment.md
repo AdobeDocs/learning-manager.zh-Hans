@@ -5,9 +5,9 @@ jcr-language: en-us
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 578cc81fe946d8c363bee0887abd66254e330c70
 workflow-type: tm+mt
-source-wordcount: '177'
+source-wordcount: '166'
 ht-degree: 2%
 ---
 
@@ -35,7 +35,6 @@ ht-degree: 2%
 | [游戏审核报告](/help/migrated/administrators/feature-summary/reports.md#gamification-audit-trail-report) | 不支持 |
 | [GSD报告](/help/migrated/administrators/feature-summary/group-success-dashboard.md) | 不支持 |
 | [L1报告](/help/migrated/administrators/feature-summary/l1-feedback-form.md) | 不支持 |
-| [Experience Builder中的未登录体验](/help/migrated/administrators/feature-summary/experience-builder/non-logged-in-experience.md) | 不支持 |
-| [学习者的未登录体验](/help/migrated/administrators/feature-summary/non-logged-in-experience-learners.md) | 不支持 |
+| [未登录体验](./administrators/feature-summary/non-logged-in-experience.md) | 不支持 |
 
 

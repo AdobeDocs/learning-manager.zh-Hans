@@ -3,23 +3,24 @@ description: 将Adobe Learning Manager扩展到Claude、ChatGPT Enterprise和自
 jcr-language: en_us
 title: Adobe Learning Manager模型上下文协议服务器
 exl-id: 8d0a25a6-1301-4f68-8db7-e3b1d3ff6537
-source-git-commit: 89aa1b5ab02eed8a61507ab162fcbbd384e6c5fc
+source-git-commit: 7e1fc94ef04248d9fe863ceedd7c9b2b4d9e5e97
 workflow-type: tm+mt
-source-wordcount: '765'
+source-wordcount: '792'
 ht-degree: 0%
 ---
 
 # Adobe Learning Manager模型上下文协议服务器
 
+## 概述
+
 模型上下文协议(MCP)是一种开放标准，允许AI客户端发现和调用外部工具。 Adobe Learning Manager MCP服务器可将Adobe Learning Manager学习者工具公开到任何MCP兼容的客户端，例如自定义企业代理、Claude或ChatGPT Enterprise。 学习者可从已使用的客户端获取培训和进度，而学习内容和记录仍保留在Adobe Learning Manager中。
 
 ## 工作原理
 
-学习者向AI客户端发送自然语言请求。 客户端选择最相关的学习者工具，并使用学习者的OAuth访问令牌调用MCP服务器。 Adobe Learning Manager在该学习者身份下运行该工具并返回结果，客户端即编写最终响应。
-
-每个呼叫均包含学习者身份。 因此，学习者只能检索他们已被允许访问的内容和记录。
-
-AI客户端调用MCP服务器，该服务器会将每个请求路由到匹配的学习者工具。
+* 学习者向AI客户端发送自然语言请求。 客户端选择最相关的学习者工具，并使用学习者的OAuth访问令牌调用MCP服务器。 Adobe Learning Manager在该学习者身份下运行该工具并返回结果，客户端即编写最终响应。
+* 每个呼叫均包含学习者身份。 因此，学习者只能检索他们已被允许访问的内容和记录。
+* AI客户端调用MCP服务器，该服务器会将每个请求路由到匹配的学习者工具。
+* 对于有关学习内容的问题，与Adobe Learning Manager Learning Assistant相比，客户的模型和说明可以更改显示的答案的措辞、格式和详细程度。
 
 ## 学习者功能
 
@@ -30,7 +31,7 @@ AI客户端调用MCP服务器，该服务器会将每个请求路由到匹配的
 * 从学习内容中获取答案。
 * 根据目标生成个性化学习路径并保存。
 
-有关完整列表，请查看&#x200B;**学习者工具参考**。
+有关完整列表，请查看[学习者工具参考](/help/migrated/learners/feature-summary/learner-tools-reference.md)。
 
 ## 客户和合作伙伴培训
 
@@ -51,7 +52,7 @@ AI客户端调用MCP服务器，该服务器会将每个请求路由到匹配的
 
 ## 员工教育
 
-已经使用AI客户端的员工（如Claude）可以在那里获取学习信息。 例如，员工无需切换到Adobe Learning Manager，即可检查已分配的学习、查看注册内容、查找主题课程或请求学习路径。 对于示例请求，进一步了解[学习者示例提示](/help/migrated/learners/feature-summary/sample-prompts-for-learners.md)。
+已经使用AI客户端的员工（如Claude）可以在那里获取学习信息。 例如，员工无需切换到Adobe Learning Manager，即可检查已分配的学习、查看注册内容、查找主题课程或请求学习路径。 有关示例请求，请参阅[学习者示例提示](/help/migrated/learners/feature-summary/sample-prompts-for-learners.md)。
 
 此方法使员工能够：
 
@@ -73,7 +74,7 @@ AI客户端调用MCP服务器，该服务器会将每个请求路由到匹配的
 
 设置分为三个角色。
 
-* **管理员：**&#x200B;在Adobe Learning Manager中创建MCP客户端应用程序并对其进行管理。 详细了解[配置MCP服务器](/help/migrated/administrators/feature-summary/configure-mcp-admin.md)。
+* **管理员：**&#x200B;在Adobe Learning Manager中创建MCP客户端应用程序并对其进行管理。 请参阅[配置MCP服务器](/help/migrated/administrators/feature-summary/configure-mcp-admin.md)。
 * **AI客户端管理员：**&#x200B;将服务器添加到组织的企业AI客户端，如Claude或ChatGPT Enterprise。
 * **学习者：**&#x200B;在AI客户端中选择&#x200B;**Connect**，对连接进行身份验证并提供其Adobe Learning Manager帐户详细信息。
 

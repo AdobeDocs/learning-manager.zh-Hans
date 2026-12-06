@@ -6,9 +6,9 @@ contentowner: mmanuel
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 881f7084eee643e8f3e91f89961332e310a6252b
 workflow-type: tm+mt
-source-wordcount: '1426'
+source-wordcount: '1457'
 ht-degree: 6%
 ---
 
@@ -244,7 +244,11 @@ getAbstract连接器提供了对简明业务书籍摘要和专业见解的访问
 - 无头学习体验创建。
 - 高级搜索和筛选功能。
 
-有关详细信息，请参阅[培训数据访问连接器](/help/migrated/integration-admin/feature-summary/training-data-access-connector.md)。
+>[!NOTE]
+> 
+> 从2026年12月M47版开始，培训数据访问(TDA)连接器已被弃用。 管理员必须通过“激活公共目录”设置启用未登录访问培训元数据。
+
+有关详细信息，请参阅[激活公共目录](../../administrators/feature-summary/non-logged-in-experience.md)。
 
 ## 电子商务和营销连接器
 

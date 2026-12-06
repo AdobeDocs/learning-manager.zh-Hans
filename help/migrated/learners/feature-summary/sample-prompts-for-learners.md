@@ -3,21 +3,23 @@ description: 查找学习者可在Claude或ChatGPT Enterprise中请求的示例�
 jcr-language: en_us
 title: Adobe Learning Manager学习者提示示例
 exl-id: e5d64ac4-03e9-49bc-95d0-bb074d55987f
-source-git-commit: 89aa1b5ab02eed8a61507ab162fcbbd384e6c5fc
+source-git-commit: 4dd14225ae90a344f9090e7a415077c3b449240b
 workflow-type: tm+mt
-source-wordcount: '181'
+source-wordcount: '260'
 ht-degree: 1%
 ---
 
 # Adobe Learning Manager学习者提示示例
 
+## 概述
+
 在Claude或ChatGPT Enterprise中使用这些提示搜索课程、检查注册情况并构建学习路径。
 
-首先连接您的AI客户端。 详细了解[将您的AI客户端连接到Adobe Learning Manager](/help/migrated/learners/feature-summary/connect-ai-client-to-alm-learner.md)。 每个提示均映射到[学习者工具引用](/help/migrated/learners/feature-summary/learner-tools-reference.md)中的某个工具。
+首先连接您的AI客户端。 查看[将您的AI客户端连接到Adobe Learning Manager](/help/migrated/learners/feature-summary/connect-ai-client-to-alm-learner.md)。 每个提示均映射到[学习者工具引用](/help/migrated/learners/feature-summary/learner-tools-reference.md)中的某个工具。
 
 >[!TIP]
 >
->根据需要命名，例如主题、课程状态或截止日期。 特定请求可帮助AI客户端选择正确的工具。
+>根据需要命名，例如主题、课程状态或截止日期。 特定请求可帮助AI客户端选择正确的工具。 对于有关学习内容的问题，您还可以请求响应格式或详细级别，例如简要摘要或分步说明。 AI客户端决定最终演示文稿，因此结果可以与Adobe Learning Manager Learning Assistant不同。
 
 ## 注册
 
@@ -39,6 +41,8 @@ ht-degree: 1%
 |----|----|
 | 在FedRAMP中，供应链风险管理意味着什么？ | answer_learning_content_question |
 | 解释我的合规性课程中的要求。 | answer_learning_content_question |
+| 用三个简明的要点说明我的合规性课程中的要求，并补充来源参考资料。 | answer_learning_content_question |
+| 逐步说明我的合规性课程中的要求，并附上来源参考资料。 | answer_learning_content_question |
 
 ## 学习路径
 

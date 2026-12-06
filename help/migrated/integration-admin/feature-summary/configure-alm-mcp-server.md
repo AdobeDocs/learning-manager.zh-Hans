@@ -3,9 +3,9 @@ description: 为您的组织配置一次模型上下文协议(MCP)服务器，�
 jcr-language: en_us
 title: 配置Adobe Learning Manager MCP服务器
 exl-id: b5d2c08e-a11e-4f55-9ba5-a652a9575678
-source-git-commit: 47770f784e9f88684c19d6c72cf08b1f36e859fe
+source-git-commit: 7e1fc94ef04248d9fe863ceedd7c9b2b4d9e5e97
 workflow-type: tm+mt
-source-wordcount: '2089'
+source-wordcount: '2173'
 ht-degree: 1%
 ---
 
@@ -27,7 +27,7 @@ MCP客户端（如Claude或ChatGPT）将请求连同学习者的OAuth访问令�
 
 服务器使用OAuth 2.0授权代码流。 AI Assistant将使用Adobe Learning Manager应用程序的客户端ID和客户端密钥作为机密客户端进行身份验证。 服务器不支持OAuth动态客户端注册。
 
-## 在Learning Manager中创建MCP服务器
+## 在Adobe Learning Manager中创建MCP服务器
 
 创建MCP服务器将设置OAuth应用程序，并为您提供MCP服务器URL、客户端ID和客户端密钥。
 
@@ -40,7 +40,7 @@ MCP客户端（如Claude或ChatGPT）将请求连同学习者的OAuth访问令�
 4. 在&#x200B;**应用程序详细信息**&#x200B;页面上，输入以下内容，然后选择&#x200B;**下一步**：
 
    * **应用程序名称：**&#x200B;最多输入50个字符，例如，对于Claude输入ALM。 学习者在授权连接时会看到此名称，因此请选择他们能够识别的名称。
-   * **重定向域：**&#x200B;输入每个AI Assistant的回调域，每行一个域。 在开始每个路径时都不要包含路径。 该字段为必填项。
+   * **重定向域：**&#x200B;输入要连接的每个AI Assistant的HTTPS域，每行一个域。 例如，输入https://claude.ai或https://chatgpt.com。 不要包含回调路径或查询参数。 该字段为必填项。
    * **描述：**&#x200B;输入最多150个字符，例如，允许学习者使用来自Claude的ALM。
 
 5. 在&#x200B;**工具配置**&#x200B;页面上，查看AI助理用于确定何时调用每个工具的工具和说明。 要更改描述，请选择&#x200B;**操作** (**...**) > **编辑**。 若要恢复默认值，请选择&#x200B;**重置**。 然后选择&#x200B;**下一步**。
@@ -57,7 +57,7 @@ MCP服务器始终具有“学习者”范围，因此没有可选择的范围�
 
 >[!IMPORTANT]
 >
->注册确切的域，如[https://chatgpt.com](https://chatgpt.com/)。 请勿使用部分通配符，例如[https://*chatgpt.com*](https://chatgpt.com)*，因为它们可以与不相关的域匹配。 要允许子域，请使用全标签通配符，如* [*https://*.example.com](https://encoded-592c9deb-987b-4562-aa3c-9fa3d37d83e9.uri/https%3a%2f%2f.example.com)。
+>在&#x200B;**重定向域**&#x200B;中仅输入域，而不输入完整的回调URL。 例如，对于回调URL https://claude.ai/api/mcp/auth_callback，请输入https://claude.ai。 对于https://chatgpt.com/connector/oauth/\&lt;id\>等ChatGPT回调URL，请输入https://chatgpt.com。 表中的完整回调URL仅供参考。
 
 如果列出其所有重定向域，则一台MCP服务器可以提供多个AI助手。 要撤销一个助理的访问权限而不影响其他助理，请为每个助理创建单独的MCP服务器。 所有服务器都使用相同的MCP服务器URL。
 
@@ -69,20 +69,18 @@ AI Assistant的管理员可连接MCP服务器。 客户端界面经常更改。 
 
 >[!NOTE]
 >
->AI客户端会重构answer_learning_content_question工具返回的响应并设置其格式，因此答案的详细程度因客户端而异。
+>当您询问有关学习内容的问题时，Adobe Learning Manager会通过answer_learning_content_question工具返回结果。 AI客户端使用自己的语言模型、首选项、项目说明和问题的措辞来编写显示的答案。 因此，它的措辞、格式和详细程度可能与Adobe Learning Manager Learning Assistant中同一问题的答案不同。 这是预期行为。 Adobe Learning Manager不控制AI客户端的最终演示文稿。
 
 在开始之前，请确认已为您的帐户启用MCP服务器，并且您具有上一节中的MCP服务器URL、客户端ID和客户端密钥。
 
 ### 连接Claude Pro或Max
 
-**注意：**&#x200B;客户会对answer_learning_content_question工具的回复重新构图并设置格式，因此问题回复的详细程度会发生变化。
-
-1. 在Claude中，转到&#x200B;**自定义** \> **连接器**。
+1. 在Claude中，转到&#x200B;**自定义** > **连接器**。
 2. 选择&#x200B;**添加** (+)，然后选择&#x200B;**添加自定义连接器**。
 3. 输入连接器详细信息，然后选择&#x200B;**继续**：
 
-   1. **名称：**&#x200B;输入学习者可识别的名称，例如Adobe Learning Manager。
-   2. **远程MCP服务器URL：**&#x200B;从“客户端凭据”页面输入格式为[https://\[alm-host\]/v1/mcp](https://[alm-host]/v1/mcp)的MCP服务器URL。
+   * **名称：**&#x200B;输入学习者可识别的名称，例如Adobe Learning Manager。
+   * **远程MCP服务器URL：**&#x200B;从“客户端凭据”页面输入格式为[https://\[alm-host\]/v1/mcp](https://[alm-host]/v1/mcp)的MCP服务器URL。
 
 4. 在&#x200B;**身份验证**&#x200B;下，保持&#x200B;**立即登录**。 Claude读取Learning Manager OAuth设置并将匹配选项标记为&#x200B;*已检测到*。
 5. 在&#x200B;**OAuth客户端**&#x200B;下，选择&#x200B;**使用您自己的OAuth客户端**。 粘贴&#x200B;**客户端ID**&#x200B;和&#x200B;**客户端密钥**。
@@ -96,12 +94,8 @@ AI Assistant的管理员可连接MCP服务器。 客户端界面经常更改。 
 
 只有组织所有者或具有可以管理连接器的角色的成员才能添加连接器。 成员永远不会看到客户端ID或客户端密钥。
 
->[!NOTE]
->
->客户会对answer_learning_content_question工具的回答重新构图并设置格式，因此问题响应的详细程度会发生变化。
-
-1. 在Claude中，以组织所有者或具有管理连接器权限的成员身份登录。
-2. 转到&#x200B;**组织设置** \> **连接器**。
+1. 在Claude中，以组织“所有者”或具有管理连接器权限的成员身份登录。
+2. 转到&#x200B;**组织设置** > **连接器**。
 3. 选择“**添加**”，将鼠标悬停在“**自定义**”上，然后选择“**Web**”。
 4. 输入名称和MCP服务器URL，然后设置&#x200B;**身份验证**&#x200B;和&#x200B;**OAuth客户端**，如上一个过程的步骤4和5中所述。
 5. 选择&#x200B;**添加**。
@@ -109,10 +103,6 @@ AI Assistant的管理员可连接MCP服务器。 客户端界面经常更改。 
 现在您的组织可以使用该连接器。 每个成员选择&#x200B;**Connect**&#x200B;并使用他们自己的帐户登录Learning Manager。
 
 ### 连接ChatGPT团队版或企业版
-
->[!NOTE]
->
->客户会对answer_learning_content_question工具的回答重新构图并设置格式，因此问题响应的详细程度会发生变化。
 
 1. 以工作区所有者或管理员身份登录ChatGPT。
 2. 在左侧边栏中，单击&#x200B;**插件**。
@@ -127,12 +117,12 @@ AI Assistant的管理员可连接MCP服务器。 客户端界面经常更改。 
 
 5. 单击&#x200B;**高级OAuth设置**。 ChatGPT会自动发现ALM OAuth端点。
 6. 在&#x200B;**客户端注册**&#x200B;下，保持&#x200B;**注册方法**&#x200B;设置为&#x200B;**用户定义的OAuth客户端**，然后在步骤1中输入&#x200B;**OAuth客户端ID**&#x200B;和&#x200B;**OAuth客户端密钥**。
-7. 检查此面板中显示的&#x200B;**回调URL**。 其域(<https://chatgpt.com>)必须位于步骤1中MCP服务器的&#x200B;**重定向域**&#x200B;中。
+7. 检查此面板中显示的&#x200B;**回调URL**。 其域（如https://chatgpt.com）必须列在MCP服务器的&#x200B;**重定向域**&#x200B;中。 不要将回调路径或查询参数复制到该字段中。
 
    ![](/help/migrated/integration-admin/feature-summary/assets/1.5-Integration-Administrator-Configure-ALM-MCP-server-image3.png)
 
-       **将自动发现端点**
-   
+   **将自动发现端点**
+
    通常不需要更改OAuth端点。 如果ChatGPT要求这些服务，请使用：身份验证URL [https://\[alm-host\]/oauth/o/authorize](https://[alm-host]/oauth/o/authorize)，令牌URL [https://\[alm-host\]/oauth/token](https://[alm-host]/oauth/token)，注册URL为空，资源[https://\[alm-host\]/v1/mcp](https://[alm-host]/v1/mcp)，范围学习者:write。
 
 8. 选择“**我理解并希望继续**”，然后单击“**创建**”。
@@ -157,7 +147,7 @@ AI Assistant的管理员可连接MCP服务器。 客户端界面经常更改。 
 
 1. 创建新的MCP服务器，如本文前面所述。
 2. 使用新的客户端ID和客户端密钥更新AI Assistant。
-3. 在&#x200B;**集成管理员** > **MCP服务器**&#x200B;中，为旧服务器选择&#x200B;**操作** (**...**) > **删除**。
+3. 在&#x200B;**集成管理员** \> **MCP服务器**&#x200B;中，为旧服务器选择&#x200B;**操作** (**...**) \>删除&#x200B;**。**
 
 切换后，学习者必须重新登录。
 
@@ -182,30 +172,30 @@ MCP服务器公开以下工具。 所有这些应用程序均以登录学习者�
 </thead>
 <tbody>
 <tr>
-<td>search_learning_items</td>
+<td>search_learning_itemsread-only</td>
 <td>在目录中搜索课程、学习路径、认证、工作辅助、徽章、技能、目录和标签。 过滤器：类型、学习者状态、技能、标签、目录、交付格式、价格和语言。 每页最多返回10个结果。</td>
 <td>“初学者蟒蛇课程”<br />
 “免费法语课堂培训”</td>
 </tr>
 <tr>
-<td>list_my_learning_enrollments</td>
+<td>list_my_learning_enrollmentsread-only</td>
 <td>列出学习者的已注册、进行中和已完成的学习，以及状态、进度和截止日期。 默认情况下，最近注册时间为优先。</td>
 <td>“我注册了什么？”<br />
 “什么即将到期？”<br />
 “我已完成的培训”</td>
 </tr>
 <tr>
-<td>get_learning_object</td>
+<td>get_learning_objectread-only</td>
 <td>按ID获取课程、学习路径、认证或工作辅助的完整详细信息，可以选择包括实例、技能和子项目。</td>
 <td>“告诉我有关第二门课程的更多信息”</td>
 </tr>
 <tr>
-<td>get_my_learning_profile</td>
+<td>get_my_learning_profileread-only</td>
 <td>获取学习者的ALM配置文件，包括帐户和经理。</td>
 <td>“谁是我在ALM的经理？”</td>
 </tr>
 <tr>
-<td>answer_learning_content_question</td>
+<td>answer_learning_content_questionuses AI积分</td>
 <td>根据课程内容和引用内容，使用ALM学习助手回答有关课程主题的问题。 返回助理用于跟进问题的对话ID。</td>
 <td>“说明我的网络课程涵盖的TCP与UDP”</td>
 </tr>
@@ -230,7 +220,7 @@ MCP服务器公开以下工具。 所有这些应用程序均以登录学习者�
 
 ## OAuth端点引用 {#oauth-endpoints-reference}
 
-Claude和ChatGPT可以自动发现这些信息。 这里列出了需要手动输入的客户或代理。 将`alm-host`替换为MCP服务器URL中的主机（您的区域主机或ALM自定义域）。
+Claude和ChatGPT可以自动发现这些信息。 这里列出了需要手动输入的客户或代理。 将\[alm-host\]替换为MCP服务器URL中的主机（您的区域主机或ALM自定义域）。
 
 | **值** | **URL** |
 |----|----|
@@ -238,7 +228,7 @@ Claude和ChatGPT可以自动发现这些信息。 这里列出了需要手动输
 | 授权URL | [https://\[alm-host\]/oauth/o/authorize](https://[alm-host]/oauth/o/authorize) |
 | 令牌 URL | [https://\[alm-host\]/oauth/token](https://[alm-host]/oauth/token) |
 | 刷新URL | [https://\[alm-host\]/oauth/token/refresh](https://[alm-host]/oauth/token/refresh) |
-| 授权服务器基础 | [https://\[alm-host\]](https://[alm-host]) |
+| 授权服务器基础 | &lbrack;https://\[alm-host](https://[alm-host)\] |
 | 资源 | [https://\[alm-host\]/v1/mcp](https://[alm-host]/v1/mcp) |
 | 范围 | 学习者:write |
 
@@ -252,6 +242,7 @@ Claude和ChatGPT可以自动发现这些信息。 这里列出了需要手动输
 | 已作为错误的ALM用户连接 | 浏览器已有一个ALM会话。 断开连接、注销ALM（或使用专用窗口），然后重新连接。 |
 | 从问答工具中“超出速率限制” | 学习者已超出问答费率限制。 请稍等片刻，然后重试。 |
 | 助手要求重新登录 | 学习者的令牌已过期或已撤销。 再次单击&#x200B;**连接**。 |
+| 在&#x200B;**工具配置**&#x200B;上选择&#x200B;**Next**&#x200B;将返回400 BAD_REQUEST，并显示消息“不提供任何路径或查询参数”。 | **重定向域**&#x200B;中的值包括回调路径或查询参数。 返回&#x200B;**应用程序详细信息**，并仅输入每个AI Assistant的HTTPS域，例如https://claude.ai或https://chatgpt.com。 然后选择&#x200B;**下一步**&#x200B;继续设置。 |
 
 ## 常见问题解答
 
@@ -259,7 +250,7 @@ Claude和ChatGPT可以自动发现这些信息。 这里列出了需要手动输
 数字 集成管理员必须在Adobe Learning Manager中创建MCP服务器（步骤1），因为MCP服务器不支持动态客户端注册。
 
 **我们是否可以使用自己的域？**
-是。 如果您的Adobe Learning Manager帐户具有自定义域，请在所有URL中使用该域代替`alm-host`。
+是。 如果您的Adobe Learning Manager帐户具有自定义域，请在所有URL中使用该域代替[alm-host]。
 
 **哪些ALM角色可以使用MCP服务器？**
 任何Adobe Learning Manager用户都可以连接。 这些工具在学习者上下文中工作，ALM自己的权限检查会应用于每个请求。

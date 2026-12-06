@@ -6,7 +6,7 @@ exl-id: cc19eca6-6b47-44b2-ad23-2d7ad8975f65
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 7c599e5211bf787e8cdb0d323fa2626d1938e71c
 workflow-type: tm+mt
 source-wordcount: '6083'
 ht-degree: 33%
@@ -803,7 +803,7 @@ Copying a folder means that you'd be adding a tag to the folder. The copy operat
 
 Adobe Learning Manager现在为作者提供了更清晰的选项来管理内容更新。 作者可以更新课程中已有的内容。 添加新版本时，版本号将显示在内容旁边。
 
-管理员访问更新了内容的课程时，新版本旁将显示“更新”按钮。 管理员还将看到清晰的更新选项，用于选择如何向学习者应用新内容版本。
+作者访问更新了内容的课程时，新版本旁将显示“更新”按钮。 作者还将看到清晰的更新选项，用于选择如何向学习者应用新内容版本。
 
 | 学习者状态 | 立即更新 | 最终更新 | 更新未开始 |
 |---|---|---|---|
@@ -813,6 +813,8 @@ Adobe Learning Manager现在为作者提供了更清晰的选项来管理内容�
 | 已完成 | V2 * | V2 * | V1（保留） |
 
 (*)表示更新版本时将重置模块。
+
+![](assets/content-expiration-date.png)
 
 更新未开始后，已完成课程的学习者可继续查看原始内容版本(V1)。 这样可防止出现意外的播放问题，并确保重新访问已完成课程的学习者获得一致的体验。
 

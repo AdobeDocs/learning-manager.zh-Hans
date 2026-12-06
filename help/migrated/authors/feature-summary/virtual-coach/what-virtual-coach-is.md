@@ -6,9 +6,9 @@ exl-id: f876ff9a-69d0-4317-883e-5d4a947aba29
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '1637'
+source-wordcount: '1662'
 ht-degree: 0%
 ---
 
@@ -97,6 +97,8 @@ AI为虚拟教练提供两个截然不同的瞬间，每个时刻都有特定的
 ## 评分的工作方式
 
 每次角色扮演都会生成总分，包括&#x200B;**知识分数**（学习者是否涵盖所需主题并提供准确信息）和&#x200B;**风格分数**（学习者如何交流 — 节奏、清晰度、填充词、句长和能量）。 作者在配置方案时设置每个组件的权重。 了解如何计算这些分数的完整明细以及如何解释报告。 了解[了解您的虚拟引导性能报告](/help/migrated/learners/feature-summary/virtual-coach/understand-virtual-coach-performance-report.md)。
+
+角色扮演发布后，及格分数、主题权重和知识/风格比例将被锁定。 有关详细信息，请查看[发布后锁定的设置](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing)。
 
 ## 关键功能
 

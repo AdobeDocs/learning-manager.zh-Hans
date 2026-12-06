@@ -6,13 +6,15 @@ exl-id: c33ec5e4-0e96-4452-ada7-d48f9c71a123
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '926'
+source-wordcount: '969'
 ht-degree: 0%
 ---
 
 # 将虚拟教练角色扮演添加到课程
+
+## 概述
 
 Publish将虚拟教练角色扮演作为工作辅助，然后将其添加到课程中，以便学习者可以在结构化学习旅程中访问它。
 
@@ -65,6 +67,8 @@ Publish将虚拟教练角色扮演作为工作辅助，然后将其添加到课�
 >[!NOTE]
 >
 >您对工作辅助所做的任何更新，包括角色扮演内容的更改，都会自动反映在所有添加了该内容的课程中。 如果正式评估包含角色扮演功能，请在做出更改后重新发布工作辅助，以便学习者看到最新版本。
+>
+>这不适用于及格分数、主题权重、知识/样式比率或学习者演示文稿上传选项。 角色扮演发布后，这些设置会被锁定，因此更新工作辅助无法更改它们。 有关详细信息，请查看[发布后锁定的设置](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing)。
 
 ## 在学习过程中打包虚拟教练
 

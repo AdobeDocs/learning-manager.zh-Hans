@@ -6,7 +6,7 @@ exl-id: da46f186-3ff3-422a-af49-31c7405fd584
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 20a0924f2fb9abe907806aae75fc4da118c33c84
 workflow-type: tm+mt
 source-wordcount: '1802'
 ht-degree: 0%
@@ -99,7 +99,7 @@ Adobe Learning Manager (ALM)中的自定义证书可让管理员和作者设计�
 
 Experience Builder中的未登录体验允许组织向所有访问者（包括未登录访问者）显示其学习内容和门户页面。 此功能旨在通过提供流畅的品牌预览来吸引、通知和吸引潜在学习者，然后再要求他们登录或注册。
 
-在Experience Builder中查看[未登录体验](/help/migrated/administrators/feature-summary/experience-builder/non-logged-in-experience.md)
+在Experience Builder中查看[未登录体验](./administrators/feature-summary/non-logged-in-experience.md)
 
 ## 高级搜索增强功能
 

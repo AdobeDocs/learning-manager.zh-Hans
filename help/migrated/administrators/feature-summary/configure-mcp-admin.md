@@ -3,9 +3,9 @@ description: 在Adobe Learning Manager中创建、管理和弃用模型上下文
 jcr-language: en_us
 title: 配置模型上下文协议服务器
 exl-id: 3130c36d-e63e-4cd6-b0ed-561371b9b261
-source-git-commit: 89aa1b5ab02eed8a61507ab162fcbbd384e6c5fc
+source-git-commit: 7e1fc94ef04248d9fe863ceedd7c9b2b4d9e5e97
 workflow-type: tm+mt
-source-wordcount: '694'
+source-wordcount: '740'
 ht-degree: 1%
 ---
 
@@ -22,30 +22,30 @@ ht-degree: 1%
 ## 创建MCP服务器
 
 1. 以管理员身份登录Adobe Learning Manager 。
-2. 导航到&#x200B;**学习中的AI** > **MCP服务器**。
+2. 转到&#x200B;**学习中的AI** > **MCP服务器**。
 3. 选择&#x200B;**新建MCP服务器**。
 4. 输入服务器详细信息，包括说明。
 
    * **服务器名称：**&#x200B;输入一个最多50个字符的名称。
    * **描述：**&#x200B;输入简短描述，最多可包含150个字符。
    * **URL：**&#x200B;输入您的公司或应用程序URL。
-   * **重定向域：**&#x200B;输入要连接的每个AI客户端的域，如[http://\*.chatgpt.com](https://encoded-592c9deb-987b-4562-aa3c-9fa3d37d83e9.uri/http%3a%2f%2f*.chatgpt.com)或[http://\*.claude.ai](https://encoded-592c9deb-987b-4562-aa3c-9fa3d37d83e9.uri/http%3a%2f%2f*.claude.ai)。 该字段为必填项。
+   * **重定向域：**&#x200B;输入要连接的每个AI客户端的HTTPS域，每行一个域。 例如，输入https://chatgpt.com或https://claude.ai。 仅输入域，而非完整的回调URL，并且不包括路径或查询参数。 该字段为必填项。
 
-   ![](assets/2_Administrator--Configure-MCP-image1.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image1.png)
 
 5. 选择&#x200B;**下一步**。
 6. 在&#x200B;**可用工具**&#x200B;页面上，查看服务器公开的学习者工具。 为MCP工具提供详细、上下文和基于目的的说明。提供每个工具的详细上下文描述。 精确的描述有助于与MCP兼容的客户端选择和调用适当的工具。 包括工具用途、支持任务、预期输入和典型用例。
 
-   ![](assets/2_Administrator--Configure-MCP-image2.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image2.png)
 
    为每个工具选择“**视图**”以查看相关说明，以确定何时选择该工具以及该工具的响应方式。
 
-   ![](assets/2_Administrator--Configure-MCP-image3.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image3.png)
 
 7. 在左侧导航窗格中选择&#x200B;**客户端凭据**。
 8. 复制&#x200B;**MCP终结点URL**、**客户端ID**&#x200B;和&#x200B;**密钥**。 在每个值旁选择&#x200B;**复制**。
 
-   ![](assets/2_Administrator--Configure-MCP-image4.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image4.png)
 
 9. 选择&#x200B;**关闭**。
 
@@ -62,16 +62,16 @@ ht-degree: 1%
 1. 在&#x200B;**可用工具**&#x200B;页面上，为工具选择&#x200B;**操作**&#x200B;菜单。
 2. 选择&#x200B;**MCP工具配置** \> **编辑**。
 
-   ![](assets/2_Administrator--Configure-MCP-image5.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image5.png)
 
 3. 在&#x200B;**编辑工具**&#x200B;对话框中，更新&#x200B;**说明/描述**。
 
-   ![](assets/2_Administrator--Configure-MCP-image6.png)
+   ![](/help/migrated/administrators/feature-summary/assets/2_Administrator--Configure-MCP-image6.png)
 
 4. 在&#x200B;**示例提示**&#x200B;下，编辑提示。 要添加提示，请选择&#x200B;**添加另一个示例**。
 5. 选择&#x200B;**“保存”**。
 
-要将工具恢复为其原始措辞，请选择该工具的&#x200B;**操作**&#x200B;菜单，然后选择&#x200B;**MCP工具配置** \> **重置**。
+要将工具恢复为其原始措辞，请选择该工具的&#x200B;**“操作”**&#x200B;菜单，然后选择&#x200B;**“MCP工具配置”**>“**重置**”。
 
 ## 编辑MCP服务器
 
@@ -101,6 +101,9 @@ ht-degree: 1%
 
 **AI客户端使用了错误的工具。**
 查看您更改的所有工具说明。 选择“**重置**”以恢复原始措辞。
+
+**在安装过程中选择“下一步”将返回“不提供任何路径或查询参数”。**
+在应用程序详细信息页面上检查&#x200B;**重定向域**。 将任何完整回调URL替换为HTTPS域。 例如，将https://claude.ai/api/mcp/auth_callback替换为https://claude.ai。 删除所有查询参数，然后继续设置。
 
 ## 最佳实践
 

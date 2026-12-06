@@ -6,9 +6,9 @@ exl-id: f37e93ef-6d76-4b7c-b4c3-f3f8c57b143c
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '365'
+source-wordcount: '406'
 ht-degree: 0%
 ---
 
@@ -23,7 +23,9 @@ Virtual Coach的&#x200B;**精选**&#x200B;和&#x200B;**可用模板**&#x200B;部
 >[!TIP]
 >
 >选择模板不会将您锁定在其默认配置中。 选择模板后，可以编辑每个字段，包括角色背景、主题、分数权重和对话打开。 将模板视为起点，而非最终设计。 有关每个可配置字段的完整说明，请参阅[创建并发布虚拟指导角色扮演](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md)。
-
+>
+>
+>在发布之前，请注意，只有发布角色扮演后，才能编辑及格分数、主题权重、知识/样式比例和学习者演示文稿上传选项。 在那之后，它们就被锁上了。 有关详细信息，请查看[发布后锁定的设置](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing)。
 
 1. 以作者身份登录Adobe Learning Manager 。
 2. 在左侧导航窗格中选择&#x200B;**虚拟教练**。

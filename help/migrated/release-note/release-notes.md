@@ -7,9 +7,9 @@ exl-id: ae9251b6-5326-42c2-881e-2ab3393d9e17
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: ef9a0b2025b894d8bf1211ab868d6a8e21426570
+source-git-commit: 20a0924f2fb9abe907806aae75fc4da118c33c84
 workflow-type: tm+mt
-source-wordcount: '40424'
+source-wordcount: '40487'
 ht-degree: 55%
 ---
 # Adobe Learning Manager发行说明
@@ -77,15 +77,15 @@ Live Hub现在支持多达5,000名与会者的会议、多语言隐藏字幕以�
 
 [了解详情](/help/migrated/administrators/feature-summary/safe-exam-browser.md)
 
-**未登录增强功能：** Learning Manager现支持对学习内容进行受控访问，且无需用户登录。
+**未登录体验增强：** Adobe Learning Manager引入了“公共目录”这一集中配置页面，管理员可通过该页面管理公众对学习内容的访问，并控制未登录访问者、搜索引擎和AI助理发现学习产品的方式。
 
-* **未登录的内容使用情况：**&#x200B;管理员打开或关闭帐户的非登录访问权限。 作者无需登录即可使用整个课程或特定模块。 学习路径和认证遵循其中的课程设置。 仅支持自学内容。
-* **公共目录：**&#x200B;管理员可选择在公共学院中显示哪些目录。
-* **搜索引擎和AI助理的发现(Beta)：**&#x200B;搜索引擎和AI助理可以发现公共学院。 每个学院都会获得自己的站点地图和robots.txt，Learning Manager会自动生成元标题、元描述和结构化数据。 此功能需要本机Adobe Learning Manager上的自定义域。
+先前可供集成管理员使用的培训数据访问(TDA)连接器已被弃用，其功能现在可在公共目录设置下使用。  管理员可以管理列入允许列表的域和数据检索，并从“公共目录”设置中的数据传送搜索服务端点。
 
->[!NOTE]
->
->此功能的文档即将发布。
+**公共目录的工作方式**
+
+* 管理员可以从高级设置启用公共目录，选择要在公共学院中显示的目录，并控制搜索引擎和AI助理如何发现公共学习页面。 Adobe Learning Manager还支持通过自动生成的sitemaps、robots.txt文件和结构化数据来进行发现。 有关详细信息，请查看[未登录体验](../administrators/feature-summary/non-logged-in-experience.md)。
+* 作者可以创建和管理可通过公共目录提供的学习内容。 查看[创建未登录的课程](/help/migrated/authors/feature-summary/non-logged-in-course.md)，了解更多信息。
+* 学习者无需登录即可探索公开提供的学习内容，并通过搜索引擎和AI助理发现相关学习机会。 有关详细信息，请查看[无需登录即可浏览课程](../learners/feature-summary/non-logged-in-course-learners.md)。
 
 **虚拟辅导：**&#x200B;虚拟辅导是AI支持的角色扮演和辅导解决方案，允许学习者练习逼真的工作场所对话。 它支持九种语言，可用作独立的工作辅助或嵌入在课程中。
 

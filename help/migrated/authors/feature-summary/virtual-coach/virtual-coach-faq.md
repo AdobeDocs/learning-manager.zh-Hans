@@ -6,9 +6,9 @@ exl-id: b8955b04-4655-413a-b570-a05b1f76285c
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '1904'
+source-wordcount: '1960'
 ht-degree: 0%
 ---
 
@@ -29,9 +29,10 @@ ht-degree: 0%
 
 4. **如何为AI共同创建助理编写良好提示？**
 输入概述方案的简短说明，如`Handling price objections in enterprise sales`或`Pitching our new product to a buying committee`。 然后，AI Assistant会询问后续问题以帮助您构建概述、AI角色和评估主题。 尽可能多地提供情景、角色和顾虑，以及您想要如何衡量成功的情况 — 在最初的描述中更详细地描述意味着在聊天中减少来回切换。 请参阅[收集虚拟引导角色扮演的材料](/help/migrated/authors/feature-summary/virtual-coach/gather-materials-for-virtual-coach-role-play.md)，以获取更完整的提示模板。
-
 5. **角色扮演发布后能否进行编辑？**
 是。 对角色设置、主题和其他配置的更改会对任何未发布的角色扮演立即生效。 如果已发布角色扮演并将其分配给学习者，请在做出更改后重新发布，以便学习者看到最新版本。
+
+   **异常：**&#x200B;发布后锁定了四个设置，无法编辑：及格分数、主题权重、知识/样式比率以及允许学习者上传自己的演示文稿切换开关。 锁定它们可保持评分、完成数据和报告的一致性，因此每个学习者都以相同的标准来衡量。 有关详细信息，请查看[发布后锁定的设置](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing)。
 
 有关一般产品、许可和管理问题，请参阅[Adobe Learning Manager Virtual Coach常见问题解答](/help/migrated/authors/feature-summary/virtual-coach/virtual-coach-faq.md)。
 

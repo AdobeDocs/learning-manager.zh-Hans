@@ -103,7 +103,7 @@ ht-degree: 1%
 查看您更改的所有工具说明。 选择“**重置**”以恢复原始措辞。
 
 **在安装过程中选择“下一步”将返回“不提供任何路径或查询参数”。**
-在应用程序详细信息页面上检查**重定向域**。 将任何完整回调URL替换为HTTPS域。 例如，将https://claude.ai/api/mcp/auth_callback替换为https://claude.ai。 删除所有查询参数，然后继续设置。
+在应用程序详细信息页面上检查&#x200B;**重定向域**。 将任何完整回调URL替换为HTTPS域。 例如，将https://claude.ai/api/mcp/auth_callback替换为https://claude.ai。 删除所有查询参数，然后继续设置。
 
 ## 最佳实践
 

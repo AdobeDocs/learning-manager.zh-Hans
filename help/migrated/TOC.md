@@ -3,9 +3,9 @@ user-guide-title: Adobe Learning Manager 指南
 breadcrumb-title: Learning Manager
 user-guide-description: Adobe Learning Manager 的文档
 nudge: true
-source-git-commit: f00d2be7e631c4c16cde39f504897731a12acd37
+source-git-commit: a5927951997c5901a39d8c8c040d9996eca4435f
 workflow-type: tm+mt
-source-wordcount: '1941'
+source-wordcount: '1948'
 ht-degree: 31%
 ---
 
@@ -22,8 +22,8 @@ ht-degree: 31%
   * [2024年11月新增功能摘要](/help/migrated/whats-new-nov-24.md)
   * [2024年7月新增功能摘要](whats-new-july-2024.md)
   * [2024年3月版新增功能](whats-new-march-2024.md)
-  * {hide-from-toc}[&#x200B; 2023年11月版新增功能](whats-new-november-2023.md)
-  * {hide-from-toc}[&#x200B; 2023年7月版新增功能](whats-new-2023-july.md)
+  * {hide-from-toc}[ 2023年11月版新增功能](whats-new-november-2023.md)
+  * {hide-from-toc}[ 2023年7月版新增功能](whats-new-2023-july.md)
   * {hide-from-toc}[Adobe Learning Manager中即将推出的更改](/help/migrated/upcoming-changes-in-adobe-learning-manager.md)
   * [发行说明](release-note/release-notes.md)
   * [系统要求](system-requirements.md)
@@ -67,6 +67,7 @@ ht-degree: 31%
     * [活动字段](/help/migrated/administrators/feature-summary/active-fields.md)
   * [启用安全考试浏览器](./administrators/feature-summary/safe-exam-browser.md)
   * [添加教室位置](administrators/feature-summary/classroom.md)
+  * [Adobe Learning Manager中的未登录学习](/help/migrated/administrators/feature-summary/non-logged-in-experience.md)
   * [创建课程实例和学习路径](administrators/feature-summary/courses.md)
   * [小组（小组）提交材料和基于评分的评估](/help/migrated/administrators/feature-summary/team-submissions-and-rubrics.md)
   * [模块访问时间控制](/help/migrated/administrators/feature-summary/module-access-time-control.md)
@@ -88,7 +89,6 @@ ht-degree: 31%
       * [概述](/help/migrated/administrators/feature-summary/experience-builder/customization-overview.md)
       * [自定义Experience Builder](/help/migrated/administrators/feature-summary/experience-builder/customization-experience-builder.md)
     * [Experience Builder准则和限制](/help/migrated/administrators/feature-summary/experience-builder/experience-builder-guidelines.md)
-    * [Experience Builder中的未登录体验](/help/migrated/administrators/feature-summary/experience-builder/non-logged-in-experience.md)
     * [使用未登录菜单URL进行自行注册](/help/migrated/administrators/feature-summary/experience-builder/non-logged-in-menu-url-self-registration.md)
   * 设置 {#settings}
     * [概述](/help/migrated/administrators/feature-summary/settings/settings-overview.md)
@@ -170,7 +170,6 @@ ht-degree: 31%
   * [映射技能到技能域](administrators/feature-summary/curation-skills.md)
   * [本机可扩展性](administrators/feature-summary/native-extensibility.md)
   * [多注册](administrators/feature-summary/multiple-enrollment.md)
-  * [学习者的未登录体验](administrators/feature-summary/non-logged-in-experience-learners.md)
   * [学习计划](administrators/feature-summary/learning-programs.md)
   * [产品术语](administrators/feature-summary/product-terminology.md)
 * 集成管理员 {#integration}
@@ -226,6 +225,7 @@ ht-degree: 31%
   * [用户登录](authors/feature-summary/user-login.md)
   * [内容库](authors/feature-summary/content-library.md)
   * [创建、修改和发布课程](authors/feature-summary/courses.md)
+  * [创建未登录课程](./authors/feature-summary/non-logged-in-course.md)
   * [使用安全考试浏览器创建课程](./authors/feature-summary/create-a-course-with-safe-exam-browser.md)
   * [创建学习路径](/help/migrated/authors/feature-summary/create-learning-path.md)
   * [目录](authors/feature-summary/catalogs.md)
@@ -311,6 +311,7 @@ ht-degree: 31%
   * [登录](learners/feature-summary/user-login.md)
   * [配置文件设置](learners/feature-summary/settings.md)
   * [目录](learners/feature-summary/catalogs.md)
+  * [浏览公共目录中的课程](../migrated/learners/feature-summary/non-logged-in-course-learners.md)
   * 虚拟教练 {#virtualcoach}
     * [使用虚拟教练练习角色扮演](learners/feature-summary/virtual-coach/practice-role-play-with-virtual-coach.md)
     * [了解您的Virtual Coach性能报告](learners/feature-summary/virtual-coach/understand-virtual-coach-performance-report.md)

@@ -6,17 +6,19 @@ exl-id: c33ec5e4-0e96-4452-ada7-d48f9c71a123
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '926'
+source-wordcount: '969'
 ht-degree: 0%
 ---
 
 # 将虚拟教练角色扮演添加到课程
 
+## 概述
+
 Publish将虚拟教练角色扮演作为工作辅助，然后将其添加到课程中，以便学习者可以在结构化学习旅程中访问它。
 
-虚拟教练角色扮演不能直接添加到课程中。 您首先可以将角色扮演作为工作辅助发布，然后将该工作辅助作为模块添加到课程中。 通过这个两步流程，您可以跨多个课程重复使用相同的角色扮演，而无需重复使用。 在框架下，已发布的角色扮演将作为LTI模块添加到内容库中，这就是如何将其部署为独立工作辅助或课程模块的。 在开始之前，如果尚未创建和发布虚拟引导角色扮演[&#128279;](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md)，请创建和发布该角色。
+虚拟教练角色扮演不能直接添加到课程中。 您首先可以将角色扮演作为工作辅助发布，然后将该工作辅助作为模块添加到课程中。 通过这个两步流程，您可以跨多个课程重复使用相同的角色扮演，而无需重复使用。 在框架下，已发布的角色扮演将作为LTI模块添加到内容库中，这就是如何将其部署为独立工作辅助或课程模块的。 在开始之前，如果尚未创建和发布虚拟引导角色扮演](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md)，请[创建和发布该角色。
 
 ## 添加角色扮演作为工作辅助
 
@@ -65,6 +67,8 @@ Publish将虚拟教练角色扮演作为工作辅助，然后将其添加到课�
 >[!NOTE]
 >
 >您对工作辅助所做的任何更新，包括角色扮演内容的更改，都会自动反映在所有添加了该内容的课程中。 如果正式评估包含角色扮演功能，请在做出更改后重新发布工作辅助，以便学习者看到最新版本。
+>
+>这不适用于及格分数、主题权重、知识/样式比率或学习者演示文稿上传选项。 角色扮演发布后，这些设置会被锁定，因此更新工作辅助无法更改它们。 有关详细信息，请查看[发布后锁定的设置](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing)。
 
 ## 在学习过程中打包虚拟教练
 
@@ -74,7 +78,7 @@ Publish将虚拟教练角色扮演作为工作辅助，然后将其添加到课�
 
 - **新员工入职和升职**，角色扮演将关注入职内容，并确认新员工已准备好进行首次实时对话。
 - **销售认证和强化**，其中角色扮演是销售支持课程末尾的认证检查点。
-- **产品发布准备**，其中角色扮演跟随发布培训，并确认代表可以在新产品投放市场之前先进行定位 — 例如，[什么是Virtual Coach &#x200B;](/help/migrated/authors/feature-summary/virtual-coach/what-virtual-coach-is.md)中描述的产品发布准备情况，在这种情况下，代表必须在多个角色购买委员会中调整他们的推销。
+- **产品发布准备**，其中角色扮演跟随发布培训，并确认代表可以在新产品投放市场之前先进行定位 — 例如，[什么是Virtual Coach ](/help/migrated/authors/feature-summary/virtual-coach/what-virtual-coach-is.md)中描述的产品发布准备情况，在这种情况下，代表必须在多个角色购买委员会中调整他们的推销。
 - **领导力和经理辅导**，其中角色扮演遵循管理技能课程，并在真正的绩效对话之前进行。
 - **合作伙伴就绪计划**，其中角色扮演确认外部合作伙伴在认证之前可以正确表示您的产品。
 - **更改管理和通信培训**，其中角色扮演在员工完成相关内容后强化新的流程或重组消息。

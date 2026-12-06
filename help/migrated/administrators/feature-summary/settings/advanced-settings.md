@@ -6,9 +6,9 @@ exl-id: 7047c89f-5f1c-4e0a-a908-20ef0eb9667d
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: d0e6ca1bc7e74c18b555ee253caae2ee4b7c8943
 workflow-type: tm+mt
-source-wordcount: '2307'
+source-wordcount: '2430'
 ht-degree: 1%
 ---
 # Adobe Learning Manager中的高级设置
@@ -296,7 +296,7 @@ To add a content folder, follow the steps:
 
 ## 假日
 
-Adobe Learning Manager中的&#x200B;**节假日**&#x200B;设置允许您定义整个组织的节假日。 讲师日历上会显示假日作为非工作日，这种情况会在安排实时讲师时影响讲师的可用性
+Adobe Learning Manager中的&#x200B;**节假日**设置允许您定义整个组织的节假日。 讲师日历上会显示假日作为非工作日，这种情况会在安排实时讲师时影响讲师的可用性
 中心会话。
 
 ### 要点
@@ -322,6 +322,23 @@ Adobe Learning Manager中的&#x200B;**节假日**&#x200B;设置允许您定义�
 创建和管理物理或虚拟教室位置库。 作者和管理员可以使用这些位置来设置讲师主导的培训(ILT)事件。 该功能可确保预先配置并轻松访问教室详细信息，例如名额限制和位置信息。
 
 有关详细信息，请参阅[在Adobe Learning Manager中添加教室位置](/help/migrated/administrators/feature-summary/classroom.md)。
+
+## 公共目录
+
+利用Adobe Learning Manager中的公共目录设置，管理员可以让访问者访问学习内容，而无需登录。 管理员可以控制哪些目录可公开访问，配置搜索引擎和AI助理发现公共学习页面的方式，并使用服务端点和允许的域为自定义学习体验或无头学习体验设置数据交付。
+
+<!-- Administrators can control which catalogs are publicly available, enable content playback for eligible learning modules, and configure how search engines and AI assistants discover public learning pages.-->
+
+**关键点**
+
+- 选择特定目录或使所有目录可公开访问。
+- 允许访问者无需登录即可浏览课程、学习路径和认证。
+  <!-- Enable content playback for supported self-paced learning modules marked for public consumption by authors.-->
+- 配置搜索和AI爬网程序的公共可发现性并控制访问权限。
+- 配置默认和单个学习对象元数据。
+- 管理自定义或无头学习体验的数据传递设置。
+
+有关更多信息，请参阅[Adobe学习管理器中的未登录学习](../non-logged-in-experience.md)。
 
 ## 报告
 

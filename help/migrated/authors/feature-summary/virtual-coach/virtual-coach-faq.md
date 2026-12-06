@@ -6,9 +6,9 @@ exl-id: b8955b04-4655-413a-b570-a05b1f76285c
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: c061ccbefe8d40154220587796062d335e35de77
+source-git-commit: 374e4c4191fad77cf58e9261bc15b050cd5c074b
 workflow-type: tm+mt
-source-wordcount: '1904'
+source-wordcount: '1960'
 ht-degree: 0%
 ---
 
@@ -19,19 +19,20 @@ ht-degree: 0%
 获取有关构建、配置和故障排除“虚拟教练”角色扮演的常见问题解答。
 
 1. **为什么我的角色扮演得分为零，即使我涵盖了大部分主题？**
-检查您的主题之一是否启用了&#x200B;**建立或中断**。 如果学习者在对话期间根本不谈及成败主题，则无论他们在所有其他方面的表现如何，模拟的最终分数均为0。 为一两个真正不可协商的主题保留成败状态，以避免在合理尝试下发生这种情况。 有关完整设置，请参阅[创建并发布虚拟指导角色扮演](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md)。
+检查您的主题之一是否启用了**建立或中断**。 如果学习者在对话期间根本不谈及成败主题，则无论他们在所有其他方面的表现如何，模拟的最终分数均为0。 为一两个真正不可协商的主题保留成败状态，以避免在合理尝试下发生这种情况。 有关完整设置，请参阅[创建并发布虚拟指导角色扮演](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md)。
 
 2. **多角色角色扮演可以包含多少个角色？**
-单个场景中最多可有4个角色，每个角色均单独配置有自己的&#x200B;**角色**、**个性**&#x200B;和&#x200B;**角色顾虑**。 当学习者需要在同一对话（例如购买委员会的推介或执行委员会的审核）中指导多个利益相关者时，请使用此选项。
+单个场景中最多可有4个角色，每个角色均单独配置有自己的**角色**、**个性**&#x200B;和&#x200B;**角色顾虑**。 当学习者需要在同一对话（例如购买委员会的推介或执行委员会的审核）中指导多个利益相关者时，请使用此选项。
 
 3. **如何在语音、聊天和视频之间进行选择？**
 这取决于您选择的角色类型。 **系统角色**&#x200B;仅支持&#x200B;**声音和视频**（一个带有口语声音的动画头像）或&#x200B;**声音**。 **自定义角色**&#x200B;支持语音交互，您可以单独为支持语音和视频模式的角色启用&#x200B;**视频头像**。 选择“语音和视频”可实现最逼真的模拟，选择“语音”则适用于不需要视觉化头像的场景，例如基于手机的培训。
 
 4. **如何为AI共同创建助理编写良好提示？**
 输入概述方案的简短说明，如`Handling price objections in enterprise sales`或`Pitching our new product to a buying committee`。 然后，AI Assistant会询问后续问题以帮助您构建概述、AI角色和评估主题。 尽可能多地提供情景、角色和顾虑，以及您想要如何衡量成功的情况 — 在最初的描述中更详细地描述意味着在聊天中减少来回切换。 请参阅[收集虚拟引导角色扮演的材料](/help/migrated/authors/feature-summary/virtual-coach/gather-materials-for-virtual-coach-role-play.md)，以获取更完整的提示模板。
-
 5. **角色扮演发布后能否进行编辑？**
 是。 对角色设置、主题和其他配置的更改会对任何未发布的角色扮演立即生效。 如果已发布角色扮演并将其分配给学习者，请在做出更改后重新发布，以便学习者看到最新版本。
+
+   **异常：**&#x200B;发布后锁定了四个设置，无法编辑：及格分数、主题权重、知识/样式比率以及允许学习者上传自己的演示文稿切换开关。 锁定它们可保持评分、完成数据和报告的一致性，因此每个学习者都以相同的标准来衡量。 有关详细信息，请查看[发布后锁定的设置](/help/migrated/authors/feature-summary/virtual-coach/create-publish-virtual-coach-role-play.md#settings-locked-after-publishing)。
 
 有关一般产品、许可和管理问题，请参阅[Adobe Learning Manager Virtual Coach常见问题解答](/help/migrated/authors/feature-summary/virtual-coach/virtual-coach-faq.md)。
 

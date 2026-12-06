@@ -164,7 +164,7 @@ Adobe Learning Manager的公共代理卡宣传了三种不同的技能。 每个
 
 ### 获取学习者访问令牌 {#obtain-token}
 
-A2A端点使用标准Adobe Learning Manager OAuth 2.0授权代码流。 所有OAuth URL均使用与代理信息卡相同的`<your-alm-domain>`。 完整详情载于[开发人员手册](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)。
+A2A端点使用标准Adobe Learning Manager OAuth 2.0授权代码流。 所有OAuth URL均使用与代理信息卡相同的`<your-alm-domain>`。 完整详情载于[开发人员手册](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/integration/developer-manual)。
 
 1. **注册应用程序。** 集成管理员在Adobe Learning Manager中创建应用程序(*Integration Admin → Applications → Register*)，其中具有您的重定向URL以及作用域`learner:read`和`learner:write`。 更改学习者数据的操作需要`learner:write`，例如保存个性化的学习路径。 注意`client_id`和`client_secret`。
 2. **发送学习者以供登录。**

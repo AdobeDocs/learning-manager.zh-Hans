@@ -3,9 +3,9 @@ user-guide-title: Adobe Learning Manager 指南
 breadcrumb-title: Learning Manager
 user-guide-description: Adobe Learning Manager 的文档
 nudge: true
-source-git-commit: a5927951997c5901a39d8c8c040d9996eca4435f
+source-git-commit: 4eebb1521dcc68588d33c9ed4e73b60566b058d7
 workflow-type: tm+mt
-source-wordcount: '1948'
+source-wordcount: '1952'
 ht-degree: 31%
 ---
 
@@ -22,8 +22,8 @@ ht-degree: 31%
   * [2024年11月新增功能摘要](/help/migrated/whats-new-nov-24.md)
   * [2024年7月新增功能摘要](whats-new-july-2024.md)
   * [2024年3月版新增功能](whats-new-march-2024.md)
-  * {hide-from-toc}[&#x200B; 2023年11月版新增功能](whats-new-november-2023.md)
-  * {hide-from-toc}[&#x200B; 2023年7月版新增功能](whats-new-2023-july.md)
+  * {hide-from-toc}[ 2023年11月版新增功能](whats-new-november-2023.md)
+  * {hide-from-toc}[ 2023年7月版新增功能](whats-new-2023-july.md)
   * {hide-from-toc}[Adobe Learning Manager中即将推出的更改](/help/migrated/upcoming-changes-in-adobe-learning-manager.md)
   * [发行说明](release-note/release-notes.md)
   * [系统要求](system-requirements.md)
@@ -179,6 +179,7 @@ ht-degree: 31%
   * [迁移手册](integration-admin/feature-summary/migration-manual.md)
   * [ALM-Workfront取消/更新触发器](integration-admin/feature-summary/alm-workfront-cancellation.md)
   * [通过Adobe Connect录制视图跟踪出席情况](integration-admin/feature-summary/track-attendance-through-adobe-connect.md)
+  * [ALM的Agent2Agent支持](integration-admin/feature-summary/a2a-support.md)
   * Adobe Learning Manager 连接器 {#connectors}
     * [连接器概述](integration-admin/feature-summary/connectors.md)
     * [ADFS连接器](integration-admin/feature-summary/adfs-connector.md)

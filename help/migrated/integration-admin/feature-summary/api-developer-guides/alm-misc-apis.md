@@ -1453,5 +1453,5 @@ API引用不描述决策规则。 在依赖该规则之前，请与ALM支持人�
 - Swagger API引用，EU： [learningmanagereu.adobe.com](https://learningmanagereu.adobe.com/docs/primeapi/v2/)
 - Swagger API参考，亚太地区： [learningmanagerapac.adobe.com](https://learningmanagerapac.adobe.com/docs/primeapi/v2/)
 - Swagger API引用，法国： [learningmanagerfr.adobe.com](https://learningmanagerfr.adobe.com/docs/primeapi/v2/)
-- [Learning Manager开发人员手册](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)
+- [Learning Manager开发人员手册](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/integration/developer-manual)
 - 相关指南：ALM Badge API开发人员指南、ALM Catalog API开发人员指南和ALM User API开发人员指南。

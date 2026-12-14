@@ -134,7 +134,7 @@ OAuth范围是应用程序授权，而不是帐户角色。 集成管理员会�
 5. 在修改现有组之前，请确认其当前状态、可编辑性、直接包含和继承的成员资格。 有效成员列表中显示的用户无需直接包含在内。
 6. 如果目录、HR集成、CSV导入或其他管理员流程控制用户属性，请与该所有者协调更改。 对属性进行更改可能会影响自动生成的组和依赖它们的组。
 
-阅读[Adobe Learning Manager](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/user-group)中的用户组，了解用户界面支持的包含和排除工作流程。
+阅读[Adobe Learning Manager](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/user-management/user-group)中的用户组，了解用户界面支持的包含和排除工作流程。
 
 ### 注册应用程序
 
@@ -1703,11 +1703,11 @@ API引用的错误模型可显示`meta.error`和`meta.detail`。 API错误可能
 | [欧盟Swagger API引用](https://learningmanagereu.adobe.com/docs/primeapi/v2/) | 欧盟账户的地区参考输入点 |
 | [APAC Swagger API引用](https://learningmanagerapac.adobe.com/docs/primeapi/v2/) | APAC帐户的区域参考输入点 |
 | [法国Swagger API引用](https://learningmanagerfr.adobe.com/docs/primeapi/v2/) | 法国客户的区域参考入口点 |
-| [Adobe Learning Manager Developer Manual](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual) | OAuth应用程序注册和常规v2 API概念 |
-| [Adobe Learning Manager中的用户组](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/user-group) | 管理员组设置、包含/排除规则、编辑、成员和删除 |
-| [目录](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/catalogs) | 目录配置、启用和组共享 |
-| [公告](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/announcements) | 推荐受众和发布/日程安排 |
-| [用户组成员资格的异步公共API](https://experienceleague.adobe.com/en/docs/learning-manager/using/api-changes/api-changes-alm#asynchronous-public-apis-for-user-group-membership) | 公共异步请求和相关指导 |
-| [用于添加和删除用户组成员资格的Webhook](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/webhooks/webhooks#webhooks-for-adding-and-removing-user-group-membership) | 完成事件、回调示例和集成管理员设置 |
+| [Adobe Learning Manager Developer Manual](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/integration/developer-manual) | OAuth应用程序注册和常规v2 API概念 |
+| [Adobe Learning Manager中的用户组](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/user-management/user-group) | 管理员组设置、包含/排除规则、编辑、成员和删除 |
+| [目录](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/catalogs) | 目录配置、启用和组共享 |
+| [公告](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/announcements) | 推荐受众和发布/日程安排 |
+| [用户组成员资格的异步公共API](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/api-changes/api-changes-alm#asynchronous-public-apis-for-user-group-membership) | 公共异步请求和相关指导 |
+| [用于添加和删除用户组成员资格的Webhook](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/integration/webhooks/webhooks#webhooks-for-adding-and-removing-user-group-membership) | 完成事件、回调示例和集成管理员设置 |
 
 使用帐户分配的区域主机处理授权和API请求。 在共享请求URL、卷曲、响应或Webhook记录之前，将令牌和个人信息标记为密文。 在生产使用之前使用批准的测试记录测试更改。

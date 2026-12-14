@@ -104,7 +104,7 @@ ht-degree: 1%
 | 管理员和集成所有者 | 同意哪个UI、CSV导入或连接器拥有商店值和用户数据 | 稍后导入可能会影响应用程序读取的数据。 与该所有者协调更改。 |
 | 作者 | 无托管Office配置或权限覆盖 | 内容创作权限不授权这些操作。 |
 
-有关记录的UI步骤，请参阅[活动字段](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/active-fields)和[在Adobe Learning Manager中添加用户](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/add-users-user-groups)。
+有关记录的UI步骤，请参阅[活动字段](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/user-management/active-fields)和[在Adobe Learning Manager中添加用户](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/user-management/add-users-user-groups)。
 
 ### 在启用管理之前规划商店字段
 
@@ -1247,13 +1247,13 @@ HTTP/1.1 204 No Content
 
 ## 其他资源
 
-- [Adobe Learning Manager开发人员手册](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)
+- [Adobe Learning Manager开发人员手册](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/integration/developer-manual)
 - [美国参考中的托管Office API](https://learningmanager.adobe.com/docs/primeapi/v2/#!/managed_office)
 - [美国Swagger API参考](https://learningmanager.adobe.com/docs/primeapi/v2/)
 - [欧盟Swagger API参考](https://learningmanagereu.adobe.com/docs/primeapi/v2/)
 - [亚太地区Swagger API参考](https://learningmanagerapac.adobe.com/docs/primeapi/v2/)
 - [法国Swagger API参考](https://learningmanagerfr.adobe.com/docs/primeapi/v2/)
-- [配置活动字段](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/active-fields)
-- [添加用户和管理用户角色](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/add-users-user-groups)
+- [配置活动字段](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/user-management/active-fields)
+- [添加用户和管理用户角色](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/user-management/add-users-user-groups)
 
 对您的帐户区域使用API参考，使用批准的测试数据测试更改，并在将工作流应用于生产用户之前确认生成的办公室和角色。

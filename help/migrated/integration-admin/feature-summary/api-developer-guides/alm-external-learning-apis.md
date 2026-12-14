@@ -1433,7 +1433,7 @@ Content-Type: application/vnd.api+json;charset=UTF-8
 ## &#x200B;17. 其他资源
 
 - [选择US、EU或APAC Swagger API引用](#test-in-the-swagger-api-reference)。
-- [Adobe Learning Manager Developer Manual](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)。
-- [Adobe Learning Manager用户指南](https://experienceleague.adobe.com/en/docs/learning-manager/using/user-guide)。
+- [Adobe Learning Manager Developer Manual](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/integration/developer-manual)。
+- [Adobe Learning Manager用户指南](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/user-guide)。
 
 使用帐户所分配主机的区域参考。 选择“角色”会更改API视图，但不会更改应用程序权限。 将令牌和个人数据放在共享请求URL、卷曲和响应示例之外。

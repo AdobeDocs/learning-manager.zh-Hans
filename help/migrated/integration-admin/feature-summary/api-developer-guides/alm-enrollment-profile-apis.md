@@ -1404,9 +1404,9 @@ Authorization: Bearer <admin-read-token>
 
 ## 其他资源
 
-- [Adobe Learning Manager开发人员手册](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)
-- [添加和管理用户，包括外部注册配置文件](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/add-users-user-groups)
-- [解决外部用户注册冲突](https://experienceleague.adobe.com/en/docs/learning-manager/using/knowledge-base/register-issue-external-user)
+- [Adobe Learning Manager开发人员手册](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/integration/developer-manual)
+- [添加和管理用户，包括外部注册配置文件](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/user-management/add-users-user-groups)
+- [解决外部用户注册冲突](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/knowledge-base/register-issue-external-user)
 - [选择您所在地区的Swagger API参考并测试操作](#test-in-the-swagger-api-reference)
 
 对配置文件和成员资格任务使用管理员的外部用户设置，对OAuth授权和令牌使用集成管理员的应用程序设置。 对于其他用户管理操作，请使用单独的用户API引用；不要假定这些配置文件端点继承其参数或权限。

@@ -6568,7 +6568,7 @@ HTTP/1.1 200 OK
 
 ## 其他资源
 
-- [开发人员手册](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)
-- [管理员社交学习设置和审核](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/social-learning-configurations-as-an-admin)
-- [社交学习学习者体验](https://experienceleague.adobe.com/en/docs/learning-manager/using/learner/social-learning-web-user)
+- [开发人员手册](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/integration/developer-manual)
+- [管理员社交学习设置和审核](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/social-learning-configurations-as-an-admin)
+- [社交学习学习者体验](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/learner/social-learning-web-user)
 - [选择帐户区域API参考](#api-reference)

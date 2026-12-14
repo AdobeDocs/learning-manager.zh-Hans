@@ -1411,11 +1411,11 @@ Accept: application/vnd.api+json;charset=UTF-8
 
 继续构建与以下Adobe Learning Manager资源的集成：
 
-- [开发人员手册：身份验证、API模型、参数和示例](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)。
+- [开发人员手册：身份验证、API模型、参数和示例](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/integration/developer-manual)。
 - [按区域划分的Swagger API引用](#test-in-the-swagger-api-reference)。 选择与您的应用程序匹配的角色。
-- [创建和修改技能和级别](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/skills-levels)。
-- [学习者的技能和级别](https://experienceleague.adobe.com/en/docs/learning-manager/using/learner/skills-levels)。
-- [从外部源导入技能](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/import-skills-external-sources)。
-- [完成课程后无法获取技能](https://experienceleague.adobe.com/en/docs/learning-manager/using/knowledge-base/skill-not-achieved)。
+- [创建和修改技能和级别](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/skills-levels)。
+- [学习者的技能和级别](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/learner/skills-levels)。
+- [从外部源导入技能](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/import-skills-external-sources)。
+- [完成课程后无法获取技能](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/knowledge-base/skill-not-achieved)。
 
 对于持久错误，请联系Adobe Learning Manager支持，并提供端点、受影响的帐户和记录ID、响应状态和标记密文的错误详细信息。 绝不要包含访问令牌或客户端密钥。

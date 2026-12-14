@@ -165,7 +165,7 @@ IRI标识一个逻辑活动，并且对于相关的模块配置必须是唯一�
 
 可选`result.response`、描述性元数据和自定义扩展在检索的语句中仍然很有用，即使这些语句没有呈现为专用转录文本列。 不要承诺每个自定义键都会成为单独的ALM UI或报表列。
 
-有关产品设置和报告工作流程，请参阅Learning Manager中的[xAPI](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/xapi)。
+有关产品设置和报告工作流程，请参阅Learning Manager中的[xAPI](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/xapi)。
 
 ## 身份验证、区域和请求标头
 
@@ -2579,9 +2579,9 @@ ALM状态请求需要UUID。 为每个独立的文档生成一个不同的UUID�
 
 ## 其他资源
 
-- [ALM xAPI设置和报告](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/xapi)。
+- [ALM xAPI设置和报告](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/xapi)。
 - [状态和活动配置文件概念](https://xapi.com/blog/deep-dive-state-activity/)，以及本指南中说明的ALM特定状态UUID/更新规则。
-- [ALM Developer Manual](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)，用于应用程序注册和单独的v2 API系列。
+- [ALM Developer Manual](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/integration/developer-manual)，用于应用程序注册和单独的v2 API系列。
 - [xAPI.com](https://xapi.com/)和[开发人员概述](https://xapi.com/developer-overview/)。
 - [语句101](https://xapi.com/statements-101/)。
 - [活动定义](https://xapi.com/deep-dive-activity/)。

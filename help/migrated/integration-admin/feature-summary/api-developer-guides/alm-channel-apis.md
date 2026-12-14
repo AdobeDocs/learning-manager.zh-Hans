@@ -124,7 +124,7 @@ API引用显示每个学习者操作&#x200B;**15个请求/分钟**&#x200B;的速
 
 1. 在管理员界面中，选择&#x200B;**频道设置**&#x200B;并启用频道功能。
 2. 在&#x200B;**频道**&#x200B;选项卡上，选择&#x200B;**添加频道**。 输入频道名称和描述，选择&#x200B;**网页**&#x200B;或&#x200B;**汇合页面**，然后输入源URL。
-3. 对于Confluence云内容，请完成[创建通道](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/create-channels)中所述的源身份验证设置。 在API示例和共享日志中保留源身份验证详细信息。
+3. 对于Confluence云内容，请完成[创建通道](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/create-channels)中所述的源身份验证设置。 在API示例和共享日志中保留源身份验证详细信息。
 4. 为预期频道设置&#x200B;**对学习者可见**。 单独配置&#x200B;**自动同步**；学习者可见性和自动同步是不同的设置。
 5. 使用&#x200B;**立即测试**&#x200B;以确认配置的源可生成视频，然后创建或保存该频道。
 6. 如果需要，请在&#x200B;**“显示高级设置”**&#x200B;下配置通道主题颜色、爬网频率和爬网深度。 UI支持的最大爬网深度为2；这是源爬网设置，不是API包含深度。
@@ -1659,9 +1659,9 @@ GET https://learningmanager.adobe.com/primeapi/v2/channels/410/comments?boardId=
 
 ## 其他资源
 
-- [Adobe Learning Manager开发人员手册](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)
-- [以管理员身份创建通道](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/create-channels)
-- [以学习者身份探索渠道并与之互动](https://experienceleague.adobe.com/en/docs/learning-manager/using/learner/discover-and-engage-with-channels)
+- [Adobe Learning Manager开发人员手册](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/integration/developer-manual)
+- [以管理员身份创建通道](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/create-channels)
+- [以学习者身份探索渠道并与之互动](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/learner/discover-and-engage-with-channels)
 - [美国Swagger API参考](https://learningmanager.adobe.com/docs/primeapi/v2/)
 - [欧盟Swagger API参考](https://learningmanagereu.adobe.com/docs/primeapi/v2/)
 - [亚太地区Swagger API参考](https://learningmanagerapac.adobe.com/docs/primeapi/v2/)

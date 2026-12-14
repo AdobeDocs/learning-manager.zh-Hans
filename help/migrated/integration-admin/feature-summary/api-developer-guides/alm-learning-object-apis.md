@@ -4719,17 +4719,17 @@ Accept: application/vnd.api+json;charset=UTF-8
 - [欧盟Swagger API参考](https://learningmanagereu.adobe.com/docs/primeapi/v2/)
 - [亚太地区Swagger API参考](https://learningmanagerapac.adobe.com/docs/primeapi/v2/)
 - [法国Swagger API参考](https://learningmanagerfr.adobe.com/docs/primeapi/v2/)
-- [应用程序开发人员手册](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)
+- [应用程序开发人员手册](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/integration/developer-manual)
 
 使用帐户分配的区域主机处理授权和API请求。 在参考中选择所需角色，并查阅确切的操作、模型和允许的值，然后再添加新工作流。
 
 ### 产品设置和学习者体验
 
-- [创建、修改和发布课程](https://experienceleague.adobe.com/en/docs/learning-manager/using/authors/courses)
-- [创建课程实例、注册学习者并配置反馈](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/courses)
-- [创建和管理认证](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/certifications)
-- [管理目录和共享](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/catalogs)
-- [学习者课程、实例切换和评分](https://experienceleague.adobe.com/en/docs/learning-manager/using/learner/courses)
-- [配置可重复使用的L1反馈表单](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/l1-feedback-form)
+- [创建、修改和发布课程](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/authors/courses)
+- [创建课程实例、注册学习者并配置反馈](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/courses)
+- [创建和管理认证](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/certifications)
+- [管理目录和共享](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/catalogs)
+- [学习者课程、实例切换和评分](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/learner/courses)
+- [配置可重复使用的L1反馈表单](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/l1-feedback-form)
 
 这些产品页面描述了UI设置和支持的体验。 它们不会向API操作添加方法、授权、可写字段或请求参数。 将本指南的端点规则和特定于角色的请求规则与应用程序连接时，使用这些体验。

@@ -127,7 +127,7 @@ GET https://learningmanager.adobe.com/primeapi/v2/learningObjects?filter.loTypes
 
 ### 配置推荐体验
 
-按照[Adobe Learning Manager中的Recommendations](https://experienceleague.adobe.com/en/docs/learning-manager/using/introduction/recommendations-adobe-learning-manager)进行操作，完成帐户设置工作流程。
+按照[Adobe Learning Manager中的Recommendations](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/introduction/recommendations-adobe-learning-manager)进行操作，完成帐户设置工作流程。
 
 1. **管理员：**&#x200B;在管理员应用程序中打开Recommendations。 在适用的情况下，使用“升级并继续”工作流程，然后配置帐户所需的产品、角色和级别标准。
 2. **管理员：**&#x200B;添加预期的条件值并检查其活动状态。 文档中介绍的产品设置至少从两个产品开始。 这不同于每个已启用系列的学习者POST要求（至少选择一个选项）；请遵循帐户的角色标准设置工作流程来设置角色值。
@@ -2012,9 +2012,9 @@ PATCH中的空族数组不是删除命令。 请改用selected-removal工作流�
 
 | 资源 | 涵盖的内容 |
 | --- | --- |
-| [Adobe Learning Manager Developer Manual](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual) | 应用程序注册、OAuth权限、API约定和常规开发人员工作流程 |
-| [Adobe Learning Manager中的Recommendations](https://experienceleague.adobe.com/en/docs/learning-manager/using/introduction/recommendations-adobe-learning-manager) | 管理员设置、数据准备、上线、作者映射和学习者推荐工作流程 |
-| [基于AI的推荐概述](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/ai-based-recommendations) | AI推荐体验的背景；对本指南中基于标准的工作流程使用适当的帐户配置 |
+| [Adobe Learning Manager Developer Manual](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/integration/developer-manual) | 应用程序注册、OAuth权限、API约定和常规开发人员工作流程 |
+| [Adobe Learning Manager中的Recommendations](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/introduction/recommendations-adobe-learning-manager) | 管理员设置、数据准备、上线、作者映射和学习者推荐工作流程 |
+| [基于AI的推荐概述](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/ai-based-recommendations) | AI推荐体验的背景；对本指南中基于标准的工作流程使用适当的帐户配置 |
 | [US Swagger API引用](https://learningmanager.adobe.com/docs/primeapi/v2/) | 为这八项操作选择“学习者”；仅将美国主机用于分配给该区域的帐户 |
 | [欧盟Swagger API引用](https://learningmanagereu.adobe.com/docs/primeapi/v2/) | 欧盟帐户的区域角色选择器和终结点引用 |
 | [APAC Swagger API引用](https://learningmanagerapac.adobe.com/docs/primeapi/v2/) | APAC帐户的区域角色选择器和端点引用 |

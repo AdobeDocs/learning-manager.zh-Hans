@@ -1699,11 +1699,11 @@ public reference明确指出，学习者API不用于非登录/共享用户访问
 
 继续构建与以下Adobe Learning Manager资源的集成：
 
-- [开发人员手册：身份验证、API模型、参数和示例](https://experienceleague.adobe.com/en/docs/learning-manager/using/integration/developer-manual)。
+- [开发人员手册：身份验证、API模型、参数和示例](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/integration/developer-manual)。
 - [按区域划分的Swagger API引用](#test-in-the-swagger-api-reference)。 选择与您的应用程序匹配的角色。
-- [添加和管理用户](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/user-management/add-users-user-groups)。
-- [设置目录和共享](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/catalogs)。
-- [创建课程并配置实例](https://experienceleague.adobe.com/en/docs/learning-manager/using/authors/courses)。
-- [设置游戏](https://experienceleague.adobe.com/en/docs/learning-manager/using/admin/gamification)。
+- [添加和管理用户](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/user-management/add-users-user-groups)。
+- [设置目录和共享](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/catalogs)。
+- [创建课程并配置实例](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/authors/courses)。
+- [设置游戏](https://experienceleague.adobe.com/zh-hans/docs/learning-manager/using/admin/gamification)。
 
 对于持久错误，请联系Adobe Learning Manager支持，并提供端点、受影响的帐户/记录ID、响应状态和标记密文的错误详细信息。 绝不要包含访问令牌或客户端密钥。

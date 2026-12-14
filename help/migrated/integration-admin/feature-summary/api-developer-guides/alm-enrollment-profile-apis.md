@@ -1110,7 +1110,7 @@ Authorization: Bearer <admin-read-token>
 ```
 
 1. 读取`data.relationships.manager.data.type`和`.id`。
-2. 在`included[]`中查找同时具有&#x200B;**** `type = user`和`id = 74001`的对象。 数组位置不是关系。
+2. 在`included[]`中查找同时具有&#x200B;**&#x200B;** `type = user`和`id = 74001`的对象。 数组位置不是关系。
 3. 读取匹配对象的`attributes.name`并允许`attributes.email`。 不要查找链接对象内的管理器属性。
 4. 如果完全相关的对象不可用，则以未解析的方式处理链接。 请勿伪造其姓名、电子邮件或帐户会员资格。
 

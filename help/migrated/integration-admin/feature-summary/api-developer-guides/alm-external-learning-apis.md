@@ -1392,7 +1392,7 @@ Content-Type: application/vnd.api+json;charset=UTF-8
 数字 此系列记录外部学习提交内容。 它不会创建外部用户注册个人资料或执行注册工作流。
 
 **当参考面板列出200个时，为什么创建return 201？**
-为POST/externalLearnings使用返回的externalLearning资源处理**201 Created**。 保留data.id并确认该资源的状态/回答。
+为POST/externalLearnings使用返回的externalLearning资源处理&#x200B;**201 Created**。 保留data.id并确认该资源的状态/回答。
 
 **是否存在PATCH操作？**
 数字 更新使用PUT/externalLearnings/{id}。 省略的属性会被保留；提供的字段数组将替换存储的答案。

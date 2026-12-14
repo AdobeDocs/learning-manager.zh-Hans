@@ -3,10 +3,10 @@ user-guide-title: Adobe Learning Manager 指南
 breadcrumb-title: Learning Manager
 user-guide-description: Adobe Learning Manager 的文档
 nudge: true
-source-git-commit: 4eebb1521dcc68588d33c9ed4e73b60566b058d7
+source-git-commit: 934290904658ed253471222d2625873bc88d8bb5
 workflow-type: tm+mt
-source-wordcount: '1952'
-ht-degree: 31%
+source-wordcount: '2003'
+ht-degree: 30%
 ---
 
 # Adobe Learning Manager 用户指南 {#using}
@@ -175,6 +175,21 @@ ht-degree: 31%
 * 集成管理员 {#integration}
   * [配置ALM MCP服务器](/help/migrated/integration-admin/feature-summary/configure-alm-mcp-server.md)
   * [应用程序开发人员手册](/help/migrated/integration-admin/feature-summary/developer-manual.md)
+  * API开发人员指南 {#api-dev-guides}
+    * [ALM徽章API](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-badge-apis.md)
+    * [ALM目录API](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-catalog-apis.md)
+    * [ALM通道API](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-channel-apis.md)
+    * [ALM注册配置文件API](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-enrollment-profile-apis.md)
+    * [ALM外部学习API](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-external-learning-apis.md)
+    * [ALM学习对象API](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-learning-object-apis.md)
+    * [ALM托管办公室API](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-managed-office-apis.md)
+    * [ALM其他API](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-misc-apis.md)
+    * [ALM推荐标准API](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-recommendation-criteria-apis.md)
+    * [ALM技能API](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-skill-apis.md)
+    * [ALM社交学习API](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-social-learning-apis.md)
+    * [ALM用户API](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-user-apis.md)
+    * [ALM用户组API](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-user-group-apis.md)
+    * [ALM xAPI](/help/migrated/integration-admin/feature-summary/api-developer-guides/alm-xapis.md)
   * [使用iFrame集成学习者助手](/help/migrated/integration-admin/feature-summary/learner-assistant-integration-embed-iframe.md)
   * [迁移手册](integration-admin/feature-summary/migration-manual.md)
   * [ALM-Workfront取消/更新触发器](integration-admin/feature-summary/alm-workfront-cancellation.md)

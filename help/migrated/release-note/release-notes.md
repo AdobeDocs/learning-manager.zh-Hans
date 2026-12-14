@@ -7,9 +7,9 @@ exl-id: ae9251b6-5326-42c2-881e-2ab3393d9e17
 product_v2:
   - id: ed12e5b7-96e3-45e7-a17f-de222065ebcb
     internal-label: Learning Manager
-source-git-commit: 20a0924f2fb9abe907806aae75fc4da118c33c84
+source-git-commit: 3c6d3dec8801036d695bd80f9d862fbc79213b65
 workflow-type: tm+mt
-source-wordcount: '40487'
+source-wordcount: '40498'
 ht-degree: 55%
 ---
 # Adobe Learning Manager发行说明
@@ -161,9 +161,9 @@ Live Hub现在支持多达5,000名与会者的会议、多语言隐藏字幕以�
 
 **本地化的实时中心界面和录制播放器**： Live Hub现在会以为Adobe Learning Manager选择的语言显示其界面，支持相同的18种语言。 基于课程语言将录制播放器本地化。
 
-**课程和学习路径的徽章信息：**&#x200B;作者添加课程或学习路径时，窗口会列出现有课程和学习路径，并提供徽章信息、发布状态和课程格式。
+**课程和学习路径的磁贴信息：**&#x200B;作者添加课程或学习路径时，窗口会列出现有课程和学习路径，并提供磁贴信息、出版物状态和课程格式（例如自学、虚拟、教室或混合）。
 
-[了解详情](/help/migrated/authors/feature-summary/create-learning-path.md)
+[了解详情](/help/migrated/authors/feature-summary/create-learning-path.md)请参阅步骤24。
 
 **自助注册配置文件的未登录页面URL：**&#x200B;每个自助注册配置文件都可以具有其自己的可共享未登录菜单URL，内置Experience Builder。 从该URL中选择&#x200B;**注册**&#x200B;的用户将被添加到其所属的配置文件。
 

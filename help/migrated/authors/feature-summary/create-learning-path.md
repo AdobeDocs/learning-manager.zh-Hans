@@ -3,7 +3,7 @@ description: 了解作者如何在作者应用程序中创建学习路径、添�
 jcr-language: en_us
 title: LP创作UI
 exl-id: 5b957eb9-c1ed-4d9a-adee-a886f96977dc
-source-git-commit: 50de25139d7095c930f785bcb8fb6ac2c0b68774
+source-git-commit: bd2dd26307914a7e3317c8e8ba859a8a3d40503d
 workflow-type: tm+mt
 source-wordcount: '581'
 ht-degree: 0%
@@ -38,7 +38,7 @@ ht-degree: 0%
 
    >[!NOTE]
    >
-   > 在保存之前的任意时刻，您可以通过选择&#x200B;**添加新语言**&#x200B;选项卡，从列表中选择一种语言，然后选择&#x200B;**保存**&#x200B;来添加新语言。 默认语言为英语。
+   >在保存之前的任意时刻，您可以通过选择&#x200B;**添加新语言**&#x200B;选项卡，从列表中选择一种语言，然后选择&#x200B;**保存**&#x200B;来添加新语言。 默认语言为英语。
 
    ![](assets/lp_auth2.png)
 

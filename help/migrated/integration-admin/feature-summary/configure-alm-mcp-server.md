@@ -3,9 +3,9 @@ description: 为您的组织配置一次模型上下文协议(MCP)服务器，�
 jcr-language: en_us
 title: 配置Adobe Learning Manager MCP服务器
 exl-id: b5d2c08e-a11e-4f55-9ba5-a652a9575678
-source-git-commit: 7e1fc94ef04248d9fe863ceedd7c9b2b4d9e5e97
+source-git-commit: a4a64151456fda9f995ce148b0c9142ea06b6736
 workflow-type: tm+mt
-source-wordcount: '2173'
+source-wordcount: '2193'
 ht-degree: 1%
 ---
 
@@ -62,6 +62,11 @@ MCP服务器始终具有“学习者”范围，因此没有可选择的范围�
 如果列出其所有重定向域，则一台MCP服务器可以提供多个AI助手。 要撤销一个助理的访问权限而不影响其他助理，请为每个助理创建单独的MCP服务器。 所有服务器都使用相同的MCP服务器URL。
 
 您只需要MCP服务器URL。 Claude和ChatGPT可自动发现Learning Manager OAuth端点。 对于手动设置，请查看Learning Manager MCP服务器的[OAuth端点](#oauth-endpoints-reference)。
+
+>[!AVAILABILITY]
+>
+>支持的AI客户端：Adobe Learning Manager MCP服务器目前支持ChatGPT和Claude。 不支持Microsoft 365 Copilot。
+
 
 ## 连接您的MCP客户端
 
@@ -228,7 +233,7 @@ Claude和ChatGPT可以自动发现这些信息。 这里列出了需要手动输
 | 授权URL | [https://\[alm-host\]/oauth/o/authorize](https://[alm-host]/oauth/o/authorize) |
 | 令牌 URL | [https://\[alm-host\]/oauth/token](https://[alm-host]/oauth/token) |
 | 刷新URL | [https://\[alm-host\]/oauth/token/refresh](https://[alm-host]/oauth/token/refresh) |
-| 授权服务器基础 | &lbrack;https://\[alm-host](https://[alm-host)\] |
+| 授权服务器基础 | [https://\[alm-host\]](https://[alm-host]) |
 | 资源 | [https://\[alm-host\]/v1/mcp](https://[alm-host]/v1/mcp) |
 | 范围 | 学习者:write |
 
